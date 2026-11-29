@@ -1232,7 +1232,7 @@
     },
     "ollama/ollama": {
       "full_name": "ollama/ollama",
-      "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "url": "https://github.com/ollama/ollama",
       "first_seen": "2026-03-22",
@@ -50491,7 +50491,7 @@
     },
     "Reukix/Reloc": {
       "full_name": "Reukix/Reloc",
-      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "language": "Swift",
       "url": "https://github.com/Reukix/Reloc",
       "first_seen": "2026-11-27",
@@ -50877,7 +50877,7 @@
         "xbox-series"
       ],
       "category": "Other",
-      "version": null
+      "version": "v0.2.2"
     },
     "umbradev315/ffmpeg-video-audio-converter": {
       "full_name": "umbradev315/ffmpeg-video-audio-converter",
@@ -51403,6 +51403,36 @@
       ],
       "category": "Other",
       "version": "v0.1.0"
+    },
+    "inworld-ai/voice-isolator": {
+      "full_name": "inworld-ai/voice-isolator",
+      "description": "Voice isolation — separating clean speech from background noise and mixed audio.",
+      "language": "Python",
+      "url": "https://github.com/inworld-ai/voice-isolator",
+      "first_seen": "2026-11-29",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "LuminaBench/lumina-sfx": {
+      "full_name": "LuminaBench/lumina-sfx",
+      "description": "An offline sound studio for coding agents. Shape a single keypress or layer a coastal storm from 2,882 editable sound effects. Export WAVs for games, apps and videos.",
+      "language": "TypeScript",
+      "url": "https://github.com/LuminaBench/lumina-sfx",
+      "first_seen": "2026-11-29",
+      "has_summary": false,
+      "topics": [
+        "agent-skills",
+        "foley",
+        "game-audio",
+        "sound-design",
+        "sound-effects",
+        "typescript",
+        "web-audio"
+      ],
+      "category": "Other",
+      "version": "v1.5.0"
     }
   }
 }

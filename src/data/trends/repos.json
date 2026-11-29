@@ -50373,7 +50373,7 @@
     "alesha-pro/llm.asm": {
       "full_name": "alesha-pro/llm.asm",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "language": "Assembly",
+      "language": "Python",
       "url": "https://github.com/alesha-pro/llm.asm",
       "first_seen": "2026-11-26",
       "has_summary": false,
@@ -51433,6 +51433,30 @@
       ],
       "category": "Other",
       "version": "v1.5.0"
+    },
+    "jianghao-jianghao-jianghao/newHoldem": {
+      "full_name": "jianghao-jianghao-jianghao/newHoldem",
+      "description": "Velvet Hold'em — Self-hosted 3D multiplayer Texas Hold'em club with CPU-only GTO/CFR solver, Bayesian opponent profiling & AI hand review | 开源 3D 德州扑克私人牌室（免 GPU · GTO 推演 · 贝叶斯对手画像 · 实时复盘）",
+      "language": "TypeScript",
+      "url": "https://github.com/jianghao-jianghao-jianghao/newHoldem",
+      "first_seen": "2026-11-29",
+      "has_summary": false,
+      "topics": [
+        "gto",
+        "holdem-poker",
+        "poker",
+        "poker-ai",
+        "poker-engine",
+        "poker-game",
+        "poker-holdem",
+        "poker-solver",
+        "solver",
+        "texas-holdem",
+        "texas-holdem-poker",
+        "typescript"
+      ],
+      "category": "Other",
+      "version": "v1.0.0"
     }
   }
 }

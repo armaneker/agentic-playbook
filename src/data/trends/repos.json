@@ -51963,7 +51963,7 @@
     },
     "Mata60/jupiter-trading-bot": {
       "full_name": "Mata60/jupiter-trading-bot",
-      "description": "Jupiter Trading Bot, Jupiter, Jupiter Trading Bot Download, Jupiter Trading Bot",
+      "description": "Jupiter Trading Bot, Jupiter Trading Bot Windows, Jupiter Trading Bot, Jupiter",
       "language": "TypeScript",
       "url": "https://github.com/Mata60/jupiter-trading-bot",
       "first_seen": "2026-11-30",
@@ -51987,7 +51987,7 @@
     },
     "sienna247/binance-trading-bot-sniper": {
       "full_name": "sienna247/binance-trading-bot-sniper",
-      "description": "Binance Trading Bot Sniper, Binance Trading Bot, Binance Trading Bot Sniper Download, Binance Trading Bot Sniper",
+      "description": "Binance Trading Bot Sniper, Binance Trading Bot Sniper Windows, Binance Trading Bot Sniper, Binance Trading Bot",
       "language": "TypeScript",
       "url": "https://github.com/sienna247/binance-trading-bot-sniper",
       "first_seen": "2026-11-30",
@@ -52194,7 +52194,7 @@
     },
     "readmet3xt-lab/foxhound": {
       "full_name": "readmet3xt-lab/foxhound",
-      "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
       "language": "Rust",
       "url": "https://github.com/readmet3xt-lab/foxhound",
       "first_seen": "2026-12-01",
@@ -52454,8 +52454,11 @@
       "first_seen": "2026-12-01",
       "has_summary": false,
       "topics": [
+        "box",
         "download",
+        "emulator",
         "free",
+        "nsp",
         "nsp-box",
         "nsp-box-download",
         "nsp-box-emulator",
@@ -52465,7 +52468,9 @@
         "nsp-box-setup",
         "portable",
         "pro",
-        "setup"
+        "setup",
+        "windows",
+        "x64"
       ],
       "category": "Other",
       "version": null
@@ -52676,6 +52681,415 @@
       ],
       "category": "Other",
       "version": "v4.3.1"
+    },
+    "baidu/Unlimited-SVG": {
+      "full_name": "baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "language": "Python",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "lobomfz/VIctory-xmem": {
+      "full_name": "lobomfz/VIctory-xmem",
+      "description": "",
+      "language": "Rust",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "gokayfem/glsl-studies": {
+      "full_name": "gokayfem/glsl-studies",
+      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "language": "GLSL",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "computer-graphics",
+        "fragment-shader",
+        "glsl",
+        "procedural-generation",
+        "procedural-materials",
+        "raymarching",
+        "shaders",
+        "signed-distance-functions",
+        "volume-rendering",
+        "webgl2"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "ZiZc3/VI-Patch": {
+      "full_name": "ZiZc3/VI-Patch",
+      "description": "VI patches for PS5",
+      "language": "C",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.9.1"
+    },
+    "eikkapine/jaxe": {
+      "full_name": "eikkapine/jaxe",
+      "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "language": "Rust",
+      "url": "https://github.com/eikkapine/jaxe",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v2026.12.01.1"
+    },
+    "dazacode/vilauncher": {
+      "full_name": "dazacode/vilauncher",
+      "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+      "language": "Rust",
+      "url": "https://github.com/dazacode/vilauncher",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "game-tools",
+        "gta",
+        "launcher",
+        "rockstar",
+        "rockstar-games",
+        "rockstargames",
+        "rust",
+        "tauri",
+        "windows"
+      ],
+      "category": "Other",
+      "version": "v2.1.1"
+    },
+    "EchoStretch/kstuff-ng": {
+      "full_name": "EchoStretch/kstuff-ng",
+      "description": "",
+      "language": "C",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.02"
+    },
+    "Moh4696/inkworks-skill": {
+      "full_name": "Moh4696/inkworks-skill",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "language": "JavaScript",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "3d",
+        "agent-skills",
+        "claude-code",
+        "education",
+        "explainer",
+        "threejs"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "wespreadjam/openaeo": {
+      "full_name": "wespreadjam/openaeo",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "antfu/img-auto-parallax": {
+      "full_name": "antfu/img-auto-parallax",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "language": "TypeScript",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "depth-estimation",
+        "photo-gallery",
+        "vgpu",
+        "webcomponents",
+        "webgl",
+        "webgpu"
+      ],
+      "category": "Other",
+      "version": "v0.3.1"
+    },
+    "HSgod/ps5-fpsunlocker-gta6": {
+      "full_name": "HSgod/ps5-fpsunlocker-gta6",
+      "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "language": "C",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "fpsunlocker",
+        "gta6",
+        "gtavi",
+        "ps5",
+        "ps5-payload"
+      ],
+      "category": "Other",
+      "version": "v1.30"
+    },
+    "Dgkncn/g1-acq-plus": {
+      "full_name": "Dgkncn/g1-acq-plus",
+      "description": "🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub",
+      "language": "Python",
+      "url": "https://github.com/Dgkncn/g1-acq-plus",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "sherwinvishesh/clara": {
+      "full_name": "sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "language": "TypeScript",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "agile",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "git-worktree",
+        "kanban",
+        "markdown",
+        "mcp",
+        "model-context-protocol",
+        "project-management",
+        "typescript"
+      ],
+      "category": "Agentic",
+      "version": "v1.0.0"
+    },
+    "erkamyaman/rea-games": {
+      "full_name": "erkamyaman/rea-games",
+      "description": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+      "language": "JavaScript",
+      "url": "https://github.com/erkamyaman/rea-games",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "2048",
+        "agent-skills",
+        "bevy",
+        "canvas",
+        "claude-code",
+        "clean-room",
+        "codex",
+        "deterministic",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "html5-game",
+        "javascript",
+        "rea",
+        "replay",
+        "reverse-engineering",
+        "rust",
+        "testing"
+      ],
+      "category": "DevTools",
+      "version": "v1.2.0"
+    },
+    "AttilaHuff/roblox-executor-x64": {
+      "full_name": "AttilaHuff/roblox-executor-x64",
+      "description": "Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
+      "language": "Lua",
+      "url": "https://github.com/AttilaHuff/roblox-executor-x64",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "cheat",
+        "executor",
+        "hack",
+        "keyless",
+        "luau",
+        "luau-executor",
+        "roblox",
+        "roblox-download-pc",
+        "roblox-executor",
+        "roblox-executor-x64",
+        "roblox-keyless",
+        "roblox-roblox",
+        "roblox-roblox-executor",
+        "roblox-script",
+        "robloxexecutor",
+        "robloxexecutor-setup",
+        "script-executor",
+        "windows"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "RMvdesi/obsidian-prism": {
+      "full_name": "RMvdesi/obsidian-prism",
+      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+      "language": "JavaScript",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "antigravity",
+        "desktop-customization",
+        "developer-tools",
+        "gplv3",
+        "optical-ui",
+        "spring-animation",
+        "theme",
+        "ui-theme",
+        "webgl2"
+      ],
+      "category": "DevTools",
+      "version": "v1.0.8"
+    },
+    "WhiteBr1ck/agy-powertools": {
+      "full_name": "WhiteBr1ck/agy-powertools",
+      "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
+      "language": "JavaScript",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "codex",
+        "telemetry",
+        "ui-enhancement"
+      ],
+      "category": "Other",
+      "version": "v2.19.9"
+    },
+    "Root0ne/gguf-radar": {
+      "full_name": "Root0ne/gguf-radar",
+      "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "language": "Python",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "ai-security",
+        "gguf",
+        "llm-security",
+        "malware-analysis",
+        "safetensors",
+        "supply-chain-security",
+        "yara"
+      ],
+      "category": "Other",
+      "version": "v0.1.7"
+    },
+    "liu-qingyuan/together-cinema": {
+      "full_name": "liu-qingyuan/together-cinema",
+      "description": "Together Cinema · 自托管的同步放映室，支持共享片库、弹幕和语音。",
+      "language": "Python",
+      "url": "https://github.com/liu-qingyuan/together-cinema",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.0"
+    },
+    "infinitary-labs/infinitary-apps": {
+      "full_name": "infinitary-labs/infinitary-apps",
+      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "language": "TypeScript",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "claude",
+        "codex",
+        "desktop-app",
+        "multi-agent",
+        "open-source"
+      ],
+      "category": "Agentic",
+      "version": "v0.8.13"
+    },
+    "relithlab/appkin": {
+      "full_name": "relithlab/appkin",
+      "description": "Appkin, a self-hosted Android app builder",
+      "language": "TypeScript",
+      "url": "https://github.com/relithlab/appkin",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.1.0"
+    },
+    "firecrawl/yoji": {
+      "full_name": "firecrawl/yoji",
+      "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "language": "TypeScript",
+      "url": "https://github.com/firecrawl/yoji",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Data",
+      "version": "v0.1.4"
+    },
+    "tshadofr/Leila": {
+      "full_name": "tshadofr/Leila",
+      "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
+      "language": "TypeScript",
+      "url": "https://github.com/tshadofr/Leila",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "dlss",
+        "emulation",
+        "gta-vi",
+        "gta6",
+        "launcher",
+        "rust",
+        "tauri",
+        "xbox"
+      ],
+      "category": "Other",
+      "version": "v1.0.0"
+    },
+    "ankurmans/vertov-screen-recorder": {
+      "full_name": "ankurmans/vertov-screen-recorder",
+      "description": "Open-source screen recorder and video messaging for Show-First Work.",
+      "language": "TypeScript",
+      "url": "https://github.com/ankurmans/vertov-screen-recorder",
+      "first_seen": "2026-12-02",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "cloudflare-workers",
+        "loom-alternative",
+        "mcp",
+        "screen-recorder",
+        "self-hosted",
+        "video-messaging"
+      ],
+      "category": "Agentic",
+      "version": null
     }
   }
 }

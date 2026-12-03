@@ -184,7 +184,7 @@
     },
     "Significant-Gravitas/AutoGPT": {
       "full_name": "Significant-Gravitas/AutoGPT",
-      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "language": "Python",
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "first_seen": "2026-03-22",
@@ -193,14 +193,20 @@
         "agentic-ai",
         "agents",
         "ai",
+        "ai-agents",
         "artificial-intelligence",
+        "automation",
         "autonomous-agents",
         "claude",
         "gpt",
         "llama-api",
         "llm",
+        "mcp",
+        "no-code",
         "openai",
-        "python"
+        "python",
+        "self-hosted",
+        "workflow-automation"
       ],
       "category": "Agentic",
       "version": "autogpt-platform-beta-v0.6.52",
@@ -48227,7 +48233,7 @@
     },
     "erkamyaman/rust-anything": {
       "full_name": "erkamyaman/rust-anything",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
       "language": "Rust",
       "url": "https://github.com/erkamyaman/rust-anything",
       "first_seen": "2026-11-18",
@@ -48452,13 +48458,21 @@
       "has_summary": false,
       "topics": [
         "agent-teams",
+        "ai-agent",
+        "desktop-app",
+        "local-ai",
         "local-llm",
+        "mcp",
         "memory",
+        "open-source",
         "personal-agent",
+        "polystrata",
         "proactive-agent",
-        "proactive-ai"
+        "proactive-ai",
+        "self-hosted",
+        "voice-assistant"
       ],
-      "category": "Other",
+      "category": "Agentic",
       "version": "desktop-v0.1.3"
     },
     "ybblab/Jiumi": {
@@ -49547,32 +49561,32 @@
     },
     "w01fb0ss/PiBot": {
       "full_name": "w01fb0ss/PiBot",
-      "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+      "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
       "language": "TypeScript",
       "url": "https://github.com/w01fb0ss/PiBot",
       "first_seen": "2026-11-23",
       "has_summary": false,
       "topics": [
-        "agent",
+        "acp",
+        "agent-client-protocol",
         "ai-agent",
-        "ai-agents",
-        "ai-assistant",
-        "android",
-        "automation",
-        "chatgpt",
+        "ai-team",
+        "antigravity",
+        "browser-automation",
+        "claude-code",
+        "codex",
         "coding-agent",
         "computer-use",
+        "cursor",
         "desktop-app",
-        "electron",
-        "llm",
         "local-first",
         "mcp",
         "multi-agent",
+        "obsidian",
         "ollama",
-        "openai",
-        "privacy",
-        "self-hosted",
-        "typescript"
+        "opencode",
+        "sandbox",
+        "self-hosted"
       ],
       "category": "Agentic",
       "version": "v0.0.3"
@@ -49597,7 +49611,7 @@
       "has_summary": false,
       "topics": [],
       "category": "Other",
-      "version": null
+      "version": "v2026.12.3"
     },
     "ivall/xcl": {
       "full_name": "ivall/xcl",
@@ -50785,7 +50799,7 @@
     },
     "ProjectLeonida/mandy": {
       "full_name": "ProjectLeonida/mandy",
-      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "description": "A port interface for running Xbox games on PC",
       "language": "Python",
       "url": "https://github.com/ProjectLeonida/mandy",
       "first_seen": "2026-11-28",
@@ -52829,17 +52843,25 @@
     },
     "HSgod/ps5-fpsunlocker-gta6": {
       "full_name": "HSgod/ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
       "language": "C",
       "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "first_seen": "2026-12-02",
       "has_summary": false,
       "topics": [
+        "60fps",
+        "60fps-patch",
+        "fg",
+        "fix",
         "fpsunlocker",
+        "framegen",
+        "framegeneration",
         "gta6",
+        "gta6-weather",
         "gtavi",
         "ps5",
-        "ps5-payload"
+        "ps5-payload",
+        "weather"
       ],
       "category": "Other",
       "version": "v1.30"
@@ -53090,6 +53112,266 @@
       ],
       "category": "Agentic",
       "version": null
+    },
+    "wrong-nebula/forma": {
+      "full_name": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "url": "https://github.com/wrong-nebula/forma",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "category": "Agentic",
+      "version": "v0.4.2"
+    },
+    "mxhm11cr/WSM": {
+      "full_name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.2"
+    },
+    "paipiange/uncensored-nsfw-ai-zh": {
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "finiteloop/truss": {
+      "full_name": "finiteloop/truss",
+      "description": "Truss is a programming language designed for agent-written software",
+      "language": "Rust",
+      "url": "https://github.com/finiteloop/truss",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "Futureppo/fuck_baidunetdisk": {
+      "full_name": "Futureppo/fuck_baidunetdisk",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "language": "Go",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
+      ],
+      "category": "Other",
+      "version": "v1.2.2"
+    },
+    "ReTerryDavis/ReVIctory": {
+      "full_name": "ReTerryDavis/ReVIctory",
+      "description": "",
+      "language": "Rust",
+      "url": "https://github.com/ReTerryDavis/ReVIctory",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.0"
+    },
+    "Fanch-hui/agy-lab": {
+      "full_name": "Fanch-hui/agy-lab",
+      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+      "language": "JavaScript",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-plugin",
+        "antigravity-plugins",
+        "chatgpt"
+      ],
+      "category": "AI / ML",
+      "version": "v0.9.3"
+    },
+    "0x1A6C1A9Y/focus-clock": {
+      "full_name": "0x1A6C1A9Y/focus-clock",
+      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
+      "language": "HTML",
+      "url": "https://github.com/0x1A6C1A9Y/focus-clock",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "DimitriFourny/fast-decomp": {
+      "full_name": "DimitriFourny/fast-decomp",
+      "description": "Ultrafast x86-64 decompiler",
+      "language": "Rust",
+      "url": "https://github.com/DimitriFourny/fast-decomp",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "Danil0v3s/ui-catalogue": {
+      "full_name": "Danil0v3s/ui-catalogue",
+      "description": "",
+      "language": "HTML",
+      "url": "https://github.com/Danil0v3s/ui-catalogue",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "mocasus/unprompted": {
+      "full_name": "mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "language": "JavaScript",
+      "url": "https://github.com/mocasus/unprompted",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ],
+      "category": "Agentic",
+      "version": "v3.2.0"
+    },
+    "forguse/ref-to-pptx-skill": {
+      "full_name": "forguse/ref-to-pptx-skill",
+      "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+      "language": "Python",
+      "url": "https://github.com/forguse/ref-to-pptx-skill",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "bikini/minecraft2shell": {
+      "full_name": "bikini/minecraft2shell",
+      "description": "Minecraft to native RCE",
+      "language": "Python",
+      "url": "https://github.com/bikini/minecraft2shell",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "LumineResearch/Lumine2": {
+      "full_name": "LumineResearch/Lumine2",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning": {
+      "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "language": "Python",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [
+        "biosignals",
+        "electrophysiology",
+        "godot",
+        "language-models",
+        "llm",
+        "llm-agents",
+        "microelectrode-arrays",
+        "neural-signals",
+        "organoid",
+        "reinforcement-learning",
+        "reproducible-research",
+        "survival-game"
+      ],
+      "category": "AI / ML",
+      "version": "research-artifacts-v1"
+    },
+    "matheusmongarde/garimpo": {
+      "full_name": "matheusmongarde/garimpo",
+      "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
+      "language": "TypeScript",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "brasil",
+        "claude-code",
+        "google-maps",
+        "google-maps-scraper",
+        "lead-generation",
+        "open-source",
+        "prospecting",
+        "whatsapp"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "ankurmans/caldrin-search-oss": {
+      "full_name": "ankurmans/caldrin-search-oss",
+      "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+      "language": "TypeScript",
+      "url": "https://github.com/ankurmans/caldrin-search-oss",
+      "first_seen": "2026-12-03",
+      "has_summary": false,
+      "topics": [
+        "aeo",
+        "ai-visibility",
+        "cloudflare-workers",
+        "mcp",
+        "rank-tracking",
+        "self-hosted",
+        "seo"
+      ],
+      "category": "Agentic",
+      "version": "v0.1.27"
     }
   }
 }

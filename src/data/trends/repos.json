@@ -44932,7 +44932,7 @@
       "has_summary": false,
       "topics": [],
       "category": "Other",
-      "version": null
+      "version": "plugin-v0.2.1"
     },
     "jhaizhou-ops/S2Arm": {
       "full_name": "jhaizhou-ops/S2Arm",
@@ -49019,7 +49019,7 @@
     },
     "XinaTian/MROffice": {
       "full_name": "XinaTian/MROffice",
-      "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+      "description": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint files; MCP for Claude, ChatGPT, Codex.",
       "language": "TypeScript",
       "url": "https://github.com/XinaTian/MROffice",
       "first_seen": "2026-11-20",
@@ -50609,7 +50609,7 @@
     },
     "SilverFeit/StikSound": {
       "full_name": "SilverFeit/StikSound",
-      "description": "StikSound — Ponle sonido de hasta 5 segundos a tus stickers PNG y GIFs animados para WhatsApp (Windows, macOS & Chrome Extension, 100% local sin instalar nada extra)",
+      "description": "Local-first sound & animated sticker studio for WhatsApp (up to 10s): turn PNGs, GIFs, clips, mic/camera captures, or public Instagram/TikTok links into Animated WebP & MP4/WebM videos — Desktop, Web, Chrome Extension & CLI/MCP.",
       "language": "TypeScript",
       "url": "https://github.com/SilverFeit/StikSound",
       "first_seen": "2026-11-27",
@@ -53372,6 +53372,154 @@
       ],
       "category": "Agentic",
       "version": "v0.1.27"
+    },
+    "nvdriver/nvdriver": {
+      "full_name": "nvdriver/nvdriver",
+      "description": "",
+      "language": "Rust",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.0"
+    },
+    "luka0x12/Lyra": {
+      "full_name": "luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "language": "Python",
+      "url": "https://github.com/luka0x12/Lyra",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "MiniMax-AI/MiniMax-M4": {
+      "full_name": "MiniMax-AI/MiniMax-M4",
+      "description": "",
+      "language": "Unknown",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "DEEIX-AI/cpui": {
+      "full_name": "DEEIX-AI/cpui",
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "language": "Rust",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust",
+        "ui"
+      ],
+      "category": "Other",
+      "version": "v0.1.3"
+    },
+    "NebuSec/ArtexPot": {
+      "full_name": "NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
+      "language": "Python",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [],
+      "category": "Mobile",
+      "version": null
+    },
+    "RX-003/g1-multiline-research": {
+      "full_name": "RX-003/g1-multiline-research",
+      "description": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
+      "language": "Shell",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.1.0"
+    },
+    "nullmoth/daisy": {
+      "full_name": "nullmoth/daisy",
+      "description": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+      "language": "C",
+      "url": "https://github.com/nullmoth/daisy",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.2"
+    },
+    "Koimsurai/Arke": {
+      "full_name": "Koimsurai/Arke",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "language": "Rust",
+      "url": "https://github.com/Koimsurai/Arke",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "category": "Other",
+      "version": "v0.11.1"
+    },
+    "Belluxx/sharp-search": {
+      "full_name": "Belluxx/sharp-search",
+      "description": "Search MCP that passes bot checks. No browser, no API keys.",
+      "language": "Python",
+      "url": "https://github.com/Belluxx/sharp-search",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "open-embodied/deephand": {
+      "full_name": "open-embodied/deephand",
+      "description": "DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源",
+      "language": "Python",
+      "url": "https://github.com/open-embodied/deephand",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "ydj515/ui-pattern-atlas": {
+      "full_name": "ydj515/ui-pattern-atlas",
+      "description": "A practical UI pattern catalog with use cases, best practices, interactive examples, and reusable React & Tailwind CSS implementations.",
+      "language": "TypeScript",
+      "url": "https://github.com/ydj515/ui-pattern-atlas",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [
+        "accessibility",
+        "design-patterns",
+        "frontend",
+        "react",
+        "storybook",
+        "tailwindcss",
+        "typescript",
+        "ui-components",
+        "ui-patterns",
+        "ux",
+        "vite"
+      ],
+      "category": "Web Framework",
+      "version": null
     }
   }
 }

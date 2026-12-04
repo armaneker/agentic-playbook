@@ -53438,8 +53438,8 @@
     },
     "RX-003/g1-multiline-research": {
       "full_name": "RX-003/g1-multiline-research",
-      "description": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
-      "language": "Shell",
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "language": "Python",
       "url": "https://github.com/RX-003/g1-multiline-research",
       "first_seen": "2026-12-04",
       "has_summary": false,
@@ -53519,6 +53519,77 @@
         "vite"
       ],
       "category": "Web Framework",
+      "version": null
+    },
+    "sarvarbekabdupattoyev/dictator-win": {
+      "full_name": "sarvarbekabdupattoyev/dictator-win",
+      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "language": "Python",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [
+        "ai-agent",
+        "dictation",
+        "telegram",
+        "whisper",
+        "windows"
+      ],
+      "category": "Agentic",
+      "version": "v0.6.0"
+    },
+    "gelenmedya/rustyfiles": {
+      "full_name": "gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "category": "Other",
+      "version": "v1.1.1"
+    },
+    "wzc520pyfm/open-intelligent-ui": {
+      "full_name": "wzc520pyfm/open-intelligent-ui",
+      "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+      "language": "TypeScript",
+      "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+      "first_seen": "2026-12-04",
+      "has_summary": false,
+      "topics": [
+        "ag-ui",
+        "agent",
+        "ai",
+        "designmd",
+        "generative-ai",
+        "genui",
+        "llm",
+        "react",
+        "ui-sdk",
+        "vue"
+      ],
+      "category": "Agentic",
       "version": null
     }
   }

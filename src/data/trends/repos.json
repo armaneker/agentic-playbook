@@ -40168,7 +40168,7 @@
     },
     "morluto/rea": {
       "full_name": "morluto/rea",
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
       "url": "https://github.com/morluto/rea",
       "first_seen": "2026-10-13",
@@ -53931,6 +53931,54 @@
       ],
       "category": "Agentic",
       "version": "v1.0.1"
+    },
+    "gamingwithhomie/larp": {
+      "full_name": "gamingwithhomie/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "language": "HLSL",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "first_seen": "2026-12-05",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.1.5"
+    },
+    "vercel-labs/tui": {
+      "full_name": "vercel-labs/tui",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "language": "TypeScript",
+      "url": "https://github.com/vercel-labs/tui",
+      "first_seen": "2026-12-05",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.1"
+    },
+    "CybeDefend/cybedefend": {
+      "full_name": "CybeDefend/cybedefend",
+      "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+      "language": "TypeScript",
+      "url": "https://github.com/CybeDefend/cybedefend",
+      "first_seen": "2026-12-05",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "appsec",
+        "aspm",
+        "coding-agents",
+        "devsecops",
+        "mcp",
+        "open-source",
+        "sarif",
+        "sast",
+        "sca",
+        "secrets-detection",
+        "security",
+        "self-hosted",
+        "snyk-alternative"
+      ],
+      "category": "Agentic",
+      "version": "v1.0.3"
     }
   }
 }

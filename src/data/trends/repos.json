@@ -54017,7 +54017,7 @@
     },
     "sfumato-ai/tela": {
       "full_name": "sfumato-ai/tela",
-      "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.1)",
+      "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
       "language": "C++",
       "url": "https://github.com/sfumato-ai/tela",
       "first_seen": "2026-12-06",
@@ -54150,6 +54150,28 @@
       "topics": [],
       "category": "Other",
       "version": "0.22.0"
+    },
+    "HKUDS/Game-Anything": {
+      "full_name": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "first_seen": "2026-12-06",
+      "has_summary": false,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "category": "Agentic",
+      "version": null
     }
   }
 }

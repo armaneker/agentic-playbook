@@ -52524,11 +52524,14 @@
       "first_seen": "2026-12-01",
       "has_summary": false,
       "topics": [
+        "3d-reconstruction",
         "3d-vision",
+        "computer-vision",
+        "multi-view-stereo",
         "reconstruction",
         "slam"
       ],
-      "category": "Other",
+      "category": "AI / ML",
       "version": null
     },
     "elkar5334/thunderstore-mod-manager": {
@@ -54090,6 +54093,63 @@
       ],
       "category": "Agentic",
       "version": "v0.2.63"
+    },
+    "ibelick/skills": {
+      "full_name": "ibelick/skills",
+      "description": "Making things with agents.",
+      "language": "Markdown",
+      "url": "https://github.com/ibelick/skills",
+      "first_seen": "2026-12-06",
+      "has_summary": false,
+      "topics": [
+        "skills"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "google-deepmind/formal-papers": {
+      "full_name": "google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "language": "Lean",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "first_seen": "2026-12-06",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "xikhar/pixelcore": {
+      "full_name": "xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "url": "https://github.com/xikhar/pixelcore",
+      "first_seen": "2026-12-06",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.0"
+    },
+    "coytx/gora": {
+      "full_name": "coytx/gora",
+      "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+      "language": "TypeScript",
+      "url": "https://github.com/coytx/gora",
+      "first_seen": "2026-12-06",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.0.114"
+    },
+    "BilibiliSponsorBlock/plugin": {
+      "full_name": "BilibiliSponsorBlock/plugin",
+      "description": "小电视空降助手（Re 复活版？）",
+      "language": "TypeScript",
+      "url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "first_seen": "2026-12-06",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "0.22.0"
     }
   }
 }

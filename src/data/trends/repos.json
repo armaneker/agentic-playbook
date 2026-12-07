@@ -54172,6 +54172,128 @@
       ],
       "category": "Agentic",
       "version": null
+    },
+    "larpcity/larp": {
+      "full_name": "larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "language": "HLSL",
+      "url": "https://github.com/larpcity/larp",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.2.3"
+    },
+    "atomsprout/vphone-windows": {
+      "full_name": "atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "language": "PowerShell",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ],
+      "category": "Mobile",
+      "version": "v0.3.1"
+    },
+    "huladabang/luci-theme-maofan": {
+      "full_name": "huladabang/luci-theme-maofan",
+      "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+      "language": "JavaScript",
+      "url": "https://github.com/huladabang/luci-theme-maofan",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.2.0"
+    },
+    "Kenzamn/lily": {
+      "full_name": "Kenzamn/lily",
+      "description": "",
+      "language": "HTML",
+      "url": "https://github.com/Kenzamn/lily",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "l0K1ngg/how-to-train-your-gpt-zh": {
+      "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "language": "Jupyter Notebook",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [
+        "chinese",
+        "deep-learning",
+        "from-scratch",
+        "gpt",
+        "llm",
+        "lora",
+        "pytorch",
+        "transformer",
+        "tutorial"
+      ],
+      "category": "AI / ML",
+      "version": null
+    },
+    "zhojyu/nedo": {
+      "full_name": "zhojyu/nedo",
+      "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+      "language": "Python",
+      "url": "https://github.com/zhojyu/nedo",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [
+        "neural-network",
+        "optimization",
+        "simulation",
+        "solver"
+      ],
+      "category": "AI / ML",
+      "version": null
+    },
+    "datawhalechina/how-agentic": {
+      "full_name": "datawhalechina/how-agentic",
+      "description": "📚 《从零开始设计智能体》",
+      "language": "Python",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [],
+      "category": "Agentic",
+      "version": null
+    },
+    "flatwhiteflow/flatwhite-ha": {
+      "full_name": "flatwhiteflow/flatwhite-ha",
+      "description": "Flatwhite: a Liquid Glass dashboard for Home Assistant, with glass panels, one moving light, and rich cards for lights, music, coffee, TV, dishwasher, Tesla and robot vacuums.",
+      "language": "TypeScript",
+      "url": "https://github.com/flatwhiteflow/flatwhite-ha",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [
+        "custom-card",
+        "dashboard",
+        "home-assistant",
+        "liquid-glass",
+        "lovelace"
+      ],
+      "category": "Other",
+      "version": "v1.4.1"
     }
   }
 }

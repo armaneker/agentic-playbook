@@ -201,10 +201,10 @@
         "autonomous-agents",
         "claude",
         "gpt",
-        "llama-api",
         "llm",
         "mcp",
         "mcp-client",
+        "n8n-alternative",
         "no-code",
         "openai",
         "python",
@@ -53533,17 +53533,25 @@
     },
     "sarvarbekabdupattoyev/dictator-win": {
       "full_name": "sarvarbekabdupattoyev/dictator-win",
-      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "language": "Python",
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
       "first_seen": "2026-12-04",
       "has_summary": false,
       "topics": [
+        "agent-memory",
         "ai-agent",
+        "computer-use",
+        "desktop-automation",
         "dictation",
+        "docker",
+        "hermes-agent",
+        "mcp",
         "telegram",
+        "telegram-bot",
         "whisper",
-        "windows"
+        "windows",
+        "windows-automation"
       ],
       "category": "Agentic",
       "version": "v0.6.0"
@@ -54294,6 +54302,87 @@
       ],
       "category": "Other",
       "version": "v1.4.1"
+    },
+    "wrong-nebula/sculta": {
+      "full_name": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "category": "Agentic",
+      "version": "v0.4.6"
+    },
+    "MiniMax-AI/MFlashKV": {
+      "full_name": "MiniMax-AI/MFlashKV",
+      "description": "",
+      "language": "C++",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "nvdriver/nvdriver-windows": {
+      "full_name": "nvdriver/nvdriver-windows",
+      "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "language": "Rust",
+      "url": "https://github.com/nvdriver/nvdriver-windows",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [
+        "driver",
+        "gpu",
+        "no-std",
+        "nvdriver",
+        "open-source",
+        "rust",
+        "wddm",
+        "windows"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "microsoft/FreeHand": {
+      "full_name": "microsoft/FreeHand",
+      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+      "language": "Python",
+      "url": "https://github.com/microsoft/FreeHand",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "RedIce007/YIERBUBU": {
+      "full_name": "RedIce007/YIERBUBU",
+      "description": "",
+      "language": "TypeScript",
+      "url": "https://github.com/RedIce007/YIERBUBU",
+      "first_seen": "2026-12-07",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.1.0"
     }
   }
 }

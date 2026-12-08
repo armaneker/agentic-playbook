@@ -53612,7 +53612,7 @@
     },
     "seeARMS/keystone": {
       "full_name": "seeARMS/keystone",
-      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
       "language": "Python",
       "url": "https://github.com/seeARMS/keystone",
       "first_seen": "2026-12-05",
@@ -54309,7 +54309,7 @@
     },
     "wrong-nebula/sculta": {
       "full_name": "wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
       "language": "Rust",
       "url": "https://github.com/wrong-nebula/sculta",
       "first_seen": "2026-12-07",
@@ -54540,6 +54540,50 @@
       "description": "Downloads and unlocks official Discord Phoenix builds on Desktop and Android",
       "language": "TypeScript",
       "url": "https://github.com/Vendicated/DiscordPhoenixPatcher",
+      "first_seen": "2026-12-08",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "Covex-Code/covex-neuron": {
+      "full_name": "Covex-Code/covex-neuron",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "first_seen": "2026-12-08",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "shengshu-ai/Vidu-S3": {
+      "full_name": "shengshu-ai/Vidu-S3",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "language": "Python",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "first_seen": "2026-12-08",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "attention-wheels-cu130-cp314-v2"
+    },
+    "QwinkleTee/fastsh": {
+      "full_name": "QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "language": "Rust",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "first_seen": "2026-12-08",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.3.0"
+    },
+    "bruceblay/materia-ui": {
+      "full_name": "bruceblay/materia-ui",
+      "description": "",
+      "language": "TypeScript",
+      "url": "https://github.com/bruceblay/materia-ui",
       "first_seen": "2026-12-08",
       "has_summary": false,
       "topics": [],

@@ -49421,7 +49421,7 @@
     },
     "pierridotite/mobile-agent-testers": {
       "full_name": "pierridotite/mobile-agent-testers",
-      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
       "language": "Python",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "first_seen": "2026-11-22",
@@ -54199,7 +54199,7 @@
     "atomsprout/vphone-windows": {
       "full_name": "atomsprout/vphone-windows",
       "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "language": "PowerShell",
+      "language": "Swift",
       "url": "https://github.com/atomsprout/vphone-windows",
       "first_seen": "2026-12-07",
       "has_summary": false,
@@ -54288,7 +54288,7 @@
       "has_summary": false,
       "topics": [],
       "category": "Agentic",
-      "version": null
+      "version": "V1.0.0"
     },
     "flatwhiteflow/flatwhite-ha": {
       "full_name": "flatwhiteflow/flatwhite-ha",
@@ -54479,7 +54479,7 @@
     },
     "aporiafox/AI-Xue": {
       "full_name": "aporiafox/AI-Xue",
-      "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
       "language": "Typst",
       "url": "https://github.com/aporiafox/AI-Xue",
       "first_seen": "2026-12-08",
@@ -54754,6 +54754,17 @@
       ],
       "category": "Database",
       "version": "v2.0.0"
+    },
+    "tiann/iDroid": {
+      "full_name": "tiann/iDroid",
+      "description": "",
+      "language": "C++",
+      "url": "https://github.com/tiann/iDroid",
+      "first_seen": "2026-12-09",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.1"
     }
   }
 }

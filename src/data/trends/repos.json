@@ -55353,6 +55353,88 @@
       ],
       "category": "Web Framework",
       "version": "avatars-v2.1.0"
+    },
+    "MeshInfiltratorGuide/Lossless-Scaling-2026": {
+      "full_name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-patched"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "ACE-Music/ACE-Music-V1-Flash": {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "category": "Other",
+      "version": "v0.1.1"
+    },
+    "anomalyco/blood": {
+      "full_name": "anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": "Unknown",
+      "url": "https://github.com/anomalyco/blood",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "category": "DevTools",
+      "version": null
+    },
+    "51bodila/awesome-chatgpt-trading": {
+      "full_name": "51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "language": "Python",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt",
+        "codex",
+        "learn-trading",
+        "llm",
+        "multi-agent",
+        "openai",
+        "paper-trading",
+        "python",
+        "quant-trading",
+        "quantitative-finance",
+        "trading-agents",
+        "trading-bot"
+      ],
+      "category": "AI / ML",
+      "version": null
     }
   }
 }

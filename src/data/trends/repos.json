@@ -48262,8 +48262,8 @@
         "porting",
         "pyo3",
         "python",
+        "rea",
         "rewrite",
-        "ruby",
         "rust",
         "typescript"
       ],
@@ -51009,14 +51009,28 @@
       "first_seen": "2026-11-28",
       "has_summary": false,
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "cursor",
-        "formal-verification"
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review",
+        "ai-coding-agent",
+        "ai-skills",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex-cli",
+        "codex-skill",
+        "cursor-ai",
+        "formal-methods",
+        "formal-verification",
+        "model-checking",
+        "openai-codex",
+        "property-based-testing",
+        "skill-library",
+        "verification",
+        "windsurf"
       ],
-      "category": "Agentic",
+      "category": "Other",
       "version": "v0.1.1"
     },
     "flint63-code/gitdesk-windows": {
@@ -54974,7 +54988,7 @@
     },
     "anshpay/simbox": {
       "full_name": "anshpay/simbox",
-      "description": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "language": "Python",
       "url": "https://github.com/anshpay/simbox",
       "first_seen": "2026-12-11",
@@ -54994,7 +55008,7 @@
         "xcode"
       ],
       "category": "Mobile",
-      "version": null
+      "version": "v0.1.1"
     },
     "eltirera1986/tumblewick-sim": {
       "full_name": "eltirera1986/tumblewick-sim",
@@ -55170,7 +55184,7 @@
         "verification"
       ],
       "category": "Other",
-      "version": null
+      "version": "ci-engine-17bc6931ce5d"
     },
     "maobao-ai/banana3-25d-parallax": {
       "full_name": "maobao-ai/banana3-25d-parallax",
@@ -55214,6 +55228,131 @@
       ],
       "category": "Database",
       "version": null
+    },
+    "RitOnchain/awesome-free-ai-apis": {
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "language": "Python",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "awesome-list",
+        "free-llm-api"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "MeshInfiltratorGuide/Lossless-Scaling-Desktop": {
+      "full_name": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-patched"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "erkamyaman/sleepytoken": {
+      "full_name": "erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "language": "Rust",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "category": "Agentic",
+      "version": "v1.0.4"
+    },
+    "warpdotdev/open-factory-spec": {
+      "full_name": "warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "language": "Unknown",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "coding-agents",
+        "developer-tools",
+        "factories-as-code",
+        "open-specification",
+        "software-factory"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "antfu/sketch-svg-match": {
+      "full_name": "antfu/sketch-svg-match",
+      "description": "Freehand sketch and visual similarity matching engine for SVG icons",
+      "language": "TypeScript",
+      "url": "https://github.com/antfu/sketch-svg-match",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "freehand",
+        "icon-search",
+        "matching",
+        "search",
+        "sketch",
+        "svg"
+      ],
+      "category": "Other",
+      "version": "v0.1.1"
+    },
+    "hi-harness/hi-harness": {
+      "full_name": "hi-harness/hi-harness",
+      "description": "Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for you.",
+      "language": "TypeScript",
+      "url": "https://github.com/hi-harness/hi-harness",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "agent-harness",
+        "ai-agents",
+        "codex-cli",
+        "desktop-app",
+        "openclaw",
+        "personal-agent",
+        "proactive-agent",
+        "typescript"
+      ],
+      "category": "Agentic",
+      "version": "v1.1.2"
+    },
+    "AdityaKodez/winkfold": {
+      "full_name": "AdityaKodez/winkfold",
+      "description": "Winkfold avatar studio and SVG avatar library",
+      "language": "TypeScript",
+      "url": "https://github.com/AdityaKodez/winkfold",
+      "first_seen": "2026-12-12",
+      "has_summary": false,
+      "topics": [
+        "avatars",
+        "nextjs"
+      ],
+      "category": "Web Framework",
+      "version": "avatars-v2.1.0"
     }
   }
 }

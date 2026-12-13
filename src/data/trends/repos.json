@@ -49326,7 +49326,7 @@
     },
     "EL4CTEO/fast-anything": {
       "full_name": "EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
       "language": "Rust",
       "url": "https://github.com/EL4CTEO/fast-anything",
       "first_seen": "2026-11-22",
@@ -54203,7 +54203,7 @@
     },
     "larpcity/larp": {
       "full_name": "larpcity/larp",
-      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "description": "LarpCity main repository.",
       "language": "HLSL",
       "url": "https://github.com/larpcity/larp",
       "first_seen": "2026-12-07",
@@ -54641,7 +54641,7 @@
     },
     "Aditya1404Sal/wasmdroid": {
       "full_name": "Aditya1404Sal/wasmdroid",
-      "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+      "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
       "language": "JavaScript",
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
       "first_seen": "2026-12-09",
@@ -55193,7 +55193,19 @@
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
       "first_seen": "2026-12-11",
       "has_summary": false,
-      "topics": [],
+      "topics": [
+        "2-5d",
+        "agent-skills",
+        "ai-video",
+        "antigravity",
+        "ffmpeg",
+        "image-to-video",
+        "nano-banana",
+        "nano-banana-3",
+        "opencv",
+        "parallax",
+        "rgba"
+      ],
       "category": "Other",
       "version": null
     },
@@ -55435,6 +55447,77 @@
       ],
       "category": "AI / ML",
       "version": null
+    },
+    "petergpt/cpp-3d-styles": {
+      "full_name": "petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "language": "C++",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "first_seen": "2026-12-13",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.0.0"
+    },
+    "huami1314/WCLab": {
+      "full_name": "huami1314/WCLab",
+      "description": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "language": "Swift",
+      "url": "https://github.com/huami1314/WCLab",
+      "first_seen": "2026-12-13",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v2.0.3"
+    },
+    "weightspacelabs/theta": {
+      "full_name": "weightspacelabs/theta",
+      "description": "Theta - a foundation model of neural networks",
+      "language": "Python",
+      "url": "https://github.com/weightspacelabs/theta",
+      "first_seen": "2026-12-13",
+      "has_summary": false,
+      "topics": [
+        "hugginface",
+        "latent-space",
+        "transformers",
+        "weight-space-learning",
+        "weight-space-programming"
+      ],
+      "category": "AI / ML",
+      "version": "v1.0.2"
+    },
+    "margbug01/MyDouyin": {
+      "full_name": "margbug01/MyDouyin",
+      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "language": "Go",
+      "url": "https://github.com/margbug01/MyDouyin",
+      "first_seen": "2026-12-13",
+      "has_summary": false,
+      "topics": [
+        "apple-silicon",
+        "avfoundation",
+        "cross-platform",
+        "danmaku",
+        "desktop-app",
+        "douyin",
+        "douyin-client",
+        "douyin-desktop",
+        "douyin-mac",
+        "golang",
+        "hongguo",
+        "live-streaming",
+        "macos",
+        "media-foundation",
+        "mygo",
+        "native-app",
+        "short-drama",
+        "tiktok-china",
+        "video-player",
+        "windows"
+      ],
+      "category": "Other",
+      "version": "v0.3.11"
     }
   }
 }

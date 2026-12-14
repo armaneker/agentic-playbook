@@ -53161,7 +53161,7 @@
     },
     "mxhm11cr/WSM": {
       "full_name": "mxhm11cr/WSM",
-      "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+      "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
       "url": "https://github.com/mxhm11cr/WSM",
       "first_seen": "2026-12-03",
@@ -53401,12 +53401,21 @@
     },
     "nvdriver/nvdriver": {
       "full_name": "nvdriver/nvdriver",
-      "description": "",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
       "language": "Rust",
       "url": "https://github.com/nvdriver/nvdriver",
       "first_seen": "2026-12-04",
       "has_summary": false,
-      "topics": [],
+      "topics": [
+        "cuda",
+        "drm",
+        "gpu-driver",
+        "linux-kernel",
+        "nvidia",
+        "open-source-driver",
+        "rust",
+        "vulkan"
+      ],
       "category": "Other",
       "version": "v0.2.0"
     },
@@ -54199,7 +54208,7 @@
         "rl-environment"
       ],
       "category": "Agentic",
-      "version": null
+      "version": "v0.1.3"
     },
     "larpcity/larp": {
       "full_name": "larpcity/larp",
@@ -54814,7 +54823,7 @@
     },
     "Misakago/langcore-live2d-studio": {
       "full_name": "Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "language": "TypeScript",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "first_seen": "2026-12-10",
@@ -54855,7 +54864,7 @@
     },
     "NVlabs/nanolize": {
       "full_name": "NVlabs/nanolize",
-      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
+      "description": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
       "language": "Python",
       "url": "https://github.com/NVlabs/nanolize",
       "first_seen": "2026-12-10",
@@ -55688,6 +55697,62 @@
       ],
       "category": "Agentic",
       "version": "v0.4.0"
+    },
+    "philschmidd/veyra-wallet": {
+      "full_name": "philschmidd/veyra-wallet",
+      "description": "Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+      "language": "TypeScript",
+      "url": "https://github.com/philschmidd/veyra-wallet",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "LewisOrton/tailremote": {
+      "full_name": "LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "language": "C",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ],
+      "category": "Other",
+      "version": "v2.1.0"
+    },
+    "future-agi/omega": {
+      "full_name": "future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "url": "https://github.com/future-agi/omega",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "category": "Agentic",
+      "version": "v1.2.0"
     }
   }
 }

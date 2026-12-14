@@ -608,7 +608,7 @@
     "anomalyco/opencode": {
       "full_name": "anomalyco/opencode",
       "description": "The open source coding agent.",
-      "language": "TypeScript",
+      "language": "Rust",
       "url": "https://github.com/anomalyco/opencode",
       "first_seen": "2026-03-22",
       "has_summary": true,
@@ -54855,7 +54855,7 @@
     },
     "NVlabs/nanolize": {
       "full_name": "NVlabs/nanolize",
-      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD",
       "language": "Python",
       "url": "https://github.com/NVlabs/nanolize",
       "first_seen": "2026-12-10",
@@ -55518,6 +55518,176 @@
       ],
       "category": "Other",
       "version": "v0.3.11"
+    },
+    "Rover1218/PixelPerch": {
+      "full_name": "Rover1218/PixelPerch",
+      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "language": "Rust",
+      "url": "https://github.com/Rover1218/PixelPerch",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [
+        "customization",
+        "desktop-app",
+        "direct2d",
+        "dock",
+        "dynamic-island",
+        "notch",
+        "notch-app",
+        "open-source",
+        "productivity",
+        "ricing",
+        "rust",
+        "taskbar",
+        "taskbar-replacement",
+        "windows",
+        "windows-11",
+        "windows-customization"
+      ],
+      "category": "Other",
+      "version": "v1.2.9"
+    },
+    "ShintoKosei/Opusetta": {
+      "full_name": "ShintoKosei/Opusetta",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "language": "Kotlin",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [
+        "android",
+        "claude",
+        "jetpack-compose",
+        "kotlin",
+        "libxposed",
+        "lsposed",
+        "miuix",
+        "privacy",
+        "region-spoofing",
+        "xposed"
+      ],
+      "category": "AI / ML",
+      "version": "v2.2.3"
+    },
+    "erick-hj010/vpngate-auto-sub": {
+      "full_name": "erick-hj010/vpngate-auto-sub",
+      "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+      "language": "Python",
+      "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "papapitufo/atlas": {
+      "full_name": "papapitufo/atlas",
+      "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+      "language": "JavaScript",
+      "url": "https://github.com/papapitufo/atlas",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [
+        "architecture",
+        "claude-code",
+        "claude-code-plugin",
+        "codebase-map",
+        "git-history",
+        "visualization"
+      ],
+      "category": "Data",
+      "version": "v0.6.0"
+    },
+    "Jaksenc/icon-design": {
+      "full_name": "Jaksenc/icon-design",
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+      "language": "Python",
+      "url": "https://github.com/Jaksenc/icon-design",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [
+        "agent-skills",
+        "claude-code-plugin",
+        "codex-plugin",
+        "cursor-plugin",
+        "design-systems",
+        "icon-design",
+        "svg"
+      ],
+      "category": "Other",
+      "version": "v0.2.0"
+    },
+    "huami1314/Facet": {
+      "full_name": "huami1314/Facet",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "language": "Swift",
+      "url": "https://github.com/huami1314/Facet",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.1.10"
+    },
+    "mikutyan4/P-Accept": {
+      "full_name": "mikutyan4/P-Accept",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "language": "Python",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [
+        "academic-writing",
+        "agent-skill",
+        "calibration",
+        "iclr",
+        "llm-evaluation",
+        "neurips",
+        "peer-review",
+        "research-tools"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "rokartur/rscode": {
+      "full_name": "rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "language": "Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.150.0.1"
+    },
+    "boraiks/circuitplan.com": {
+      "full_name": "boraiks/circuitplan.com",
+      "description": "Snap your schematic. Build it on a breadboard, step by step.",
+      "language": "TypeScript",
+      "url": "https://github.com/boraiks/circuitplan.com",
+      "first_seen": "2026-12-14",
+      "has_summary": false,
+      "topics": [
+        "arduino",
+        "breadboard",
+        "circuit",
+        "circuit-diagram",
+        "edtech",
+        "education",
+        "electrical-engineering-student",
+        "electronics",
+        "electronics-education",
+        "esp32",
+        "kicad",
+        "ltspice",
+        "mcp",
+        "pinout",
+        "react",
+        "schematic",
+        "threejs",
+        "typescript"
+      ],
+      "category": "Agentic",
+      "version": "v0.4.0"
     }
   }
 }

@@ -54997,7 +54997,7 @@
     },
     "anshpay/simbox": {
       "full_name": "anshpay/simbox",
-      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
       "language": "Python",
       "url": "https://github.com/anshpay/simbox",
       "first_seen": "2026-12-11",
@@ -55197,7 +55197,7 @@
     },
     "maobao-ai/banana3-25d-parallax": {
       "full_name": "maobao-ai/banana3-25d-parallax",
-      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
       "language": "Python",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
       "first_seen": "2026-12-11",
@@ -55216,7 +55216,7 @@
         "rgba"
       ],
       "category": "Other",
-      "version": null
+      "version": "v1.1.0"
     },
     "matheusmongarde/pulse": {
       "full_name": "matheusmongarde/pulse",
@@ -55753,6 +55753,168 @@
       ],
       "category": "Agentic",
       "version": "v1.2.0"
+    },
+    "walidboulanouar/freefall": {
+      "full_name": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "language": "Python",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "swift",
+        "swiftui",
+        "voice-assistant"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "zhenbai123/GPT-code-video-skills": {
+      "full_name": "zhenbai123/GPT-code-video-skills",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "language": "Python",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [],
+      "category": "AI / ML",
+      "version": null
+    },
+    "lostfnm/hotd0g": {
+      "full_name": "lostfnm/hotd0g",
+      "description": "",
+      "language": "Objective-C",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "seek0999v2/Polaris": {
+      "full_name": "seek0999v2/Polaris",
+      "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+      "language": "JavaScript",
+      "url": "https://github.com/seek0999v2/Polaris",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [
+        "cue4parse",
+        "datamining",
+        "electron",
+        "fortnite",
+        "fortnite-api",
+        "fortnite-companion",
+        "fortnite-item-shop",
+        "fortnite-map",
+        "fortnite-sprites",
+        "item-shop",
+        "windows",
+        "windows-app"
+      ],
+      "category": "Other",
+      "version": "v0.3.16"
+    },
+    "cayden970207/nb3-pixel-character-craft": {
+      "full_name": "cayden970207/nb3-pixel-character-craft",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "language": "Python",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [
+        "agent-skill",
+        "cc0",
+        "gamedev",
+        "godot",
+        "indie-game",
+        "isometric",
+        "nano-banana-3",
+        "pixel-art",
+        "sprite-sheet",
+        "top-down"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "hejingzhouai/geminidock": {
+      "full_name": "hejingzhouai/geminidock",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "language": "Python",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "geminidock",
+        "macos",
+        "mcp",
+        "subagent",
+        "swift"
+      ],
+      "category": "Agentic",
+      "version": "v1.4.0"
+    },
+    "Setups-Works/getfoss": {
+      "full_name": "Setups-Works/getfoss",
+      "description": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+      "language": "TypeScript",
+      "url": "https://github.com/Setups-Works/getfoss",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [
+        "app-store",
+        "foss",
+        "github-api",
+        "nextjs",
+        "open-source"
+      ],
+      "category": "Web Framework",
+      "version": "v2.0.0"
+    },
+    "bubugx/lumo": {
+      "full_name": "bubugx/lumo",
+      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "language": "TypeScript",
+      "url": "https://github.com/bubugx/lumo",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "local-first",
+        "mcp",
+        "tauri"
+      ],
+      "category": "Agentic",
+      "version": "v0.1.69"
+    },
+    "ericflo/webgpu-virtual-mesh": {
+      "full_name": "ericflo/webgpu-virtual-mesh",
+      "description": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
+      "language": "TypeScript",
+      "url": "https://github.com/ericflo/webgpu-virtual-mesh",
+      "first_seen": "2026-12-15",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
     }
   }
 }

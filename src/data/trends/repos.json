@@ -56081,6 +56081,68 @@
       ],
       "category": "Agentic",
       "version": "v0.11.4"
+    },
+    "lymvista/DeskDive": {
+      "full_name": "lymvista/DeskDive",
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "language": "Rust",
+      "url": "https://github.com/lymvista/DeskDive",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "voice-control",
+        "windows"
+      ],
+      "category": "Agentic",
+      "version": "v0.2.0"
+    },
+    "11charts/11charts-app": {
+      "full_name": "11charts/11charts-app",
+      "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "language": "Unknown",
+      "url": "https://github.com/11charts/11charts-app",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [
+        "binance",
+        "binance-api",
+        "bybit-api",
+        "cme",
+        "daytrading",
+        "footprint-charts",
+        "futures",
+        "futures-long-short",
+        "futures-market",
+        "hyperliquid",
+        "mmt",
+        "mnq",
+        "orderflow",
+        "orderflow-auction",
+        "orderflow-imbalance",
+        "orderflow-project",
+        "orderflowticks",
+        "smartmoney",
+        "smartmoneyconcepts",
+        "trading"
+      ],
+      "category": "Other",
+      "version": "v1.12.60"
     }
   }
 }

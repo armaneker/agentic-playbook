@@ -55776,7 +55776,7 @@
         "voice-assistant"
       ],
       "category": "Agentic",
-      "version": null
+      "version": "v0.2.0"
     },
     "zhenbai123/GPT-code-video-skills": {
       "full_name": "zhenbai123/GPT-code-video-skills",
@@ -55915,6 +55915,172 @@
       "topics": [],
       "category": "Other",
       "version": null
+    },
+    "saadkamal/opensky": {
+      "full_name": "saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "url": "https://github.com/saadkamal/opensky",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "category": "Agentic",
+      "version": "v0.7.0"
+    },
+    "O2eg/prompt-and-agent-engineering": {
+      "full_name": "O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "language": "Python",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering",
+        "spec-driven-development",
+        "textbook"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "SamG-Coder/ProcThreeTree": {
+      "full_name": "SamG-Coder/ProcThreeTree",
+      "description": "",
+      "language": "JavaScript",
+      "url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v2.17.0"
+    },
+    "Exploit-Garbage/Plumb": {
+      "full_name": "Exploit-Garbage/Plumb",
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "language": "Python",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [
+        "0day",
+        "ai-security",
+        "appsec",
+        "autonomous-agents",
+        "codex",
+        "cybersecurity",
+        "exploit-development",
+        "llm-agents",
+        "multi-agent",
+        "offensive-security",
+        "rce",
+        "reverse-engineering",
+        "security-research",
+        "vulnerability-research",
+        "zero-day"
+      ],
+      "category": "Agentic",
+      "version": "v1.0.0"
+    },
+    "lovisdotio/cloud-lab": {
+      "full_name": "lovisdotio/cloud-lab",
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "language": "JavaScript",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "xsser/agx": {
+      "full_name": "xsser/agx",
+      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "language": "Python",
+      "url": "https://github.com/xsser/agx",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [
+        "antigravity",
+        "cli",
+        "gemini",
+        "mcp-server",
+        "subagents",
+        "tailscale",
+        "tui",
+        "vertex-ai"
+      ],
+      "category": "DevTools",
+      "version": null
+    },
+    "Jaciezyt/bot-avatar": {
+      "full_name": "Jaciezyt/bot-avatar",
+      "description": "A flat character avatar that turns its head and eyes toward the cursor (2.5D, WebGL)",
+      "language": "TypeScript",
+      "url": "https://github.com/Jaciezyt/bot-avatar",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.1.2"
+    },
+    "mirabase/mirabase": {
+      "full_name": "mirabase/mirabase",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "language": "TypeScript",
+      "url": "https://github.com/mirabase/mirabase",
+      "first_seen": "2026-12-16",
+      "has_summary": false,
+      "topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai-agents",
+        "ai-memory",
+        "claude-code",
+        "context-engineering",
+        "filesystem",
+        "knowledge-base",
+        "langchain",
+        "llm",
+        "llm-memory",
+        "long-term-memory",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "postgresql",
+        "rag",
+        "self-hosted",
+        "token-optimization",
+        "versioning"
+      ],
+      "category": "Agentic",
+      "version": "v0.11.4"
     }
   }
 }

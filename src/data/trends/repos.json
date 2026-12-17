@@ -55765,15 +55765,21 @@
         "ai-agent",
         "claude",
         "computer-use",
+        "desktop-agent",
         "gemini",
+        "linux",
         "llm",
         "macos",
         "mcp",
         "open-source",
         "openai",
+        "screen-agent",
+        "skydive-alternative",
         "swift",
         "swiftui",
-        "voice-assistant"
+        "voice-assistant",
+        "voice-control",
+        "windows"
       ],
       "category": "Agentic",
       "version": "v0.2.0"
@@ -56143,6 +56149,171 @@
       ],
       "category": "Other",
       "version": "v1.12.60"
+    },
+    "azakhary/humanoit": {
+      "full_name": "azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "url": "https://github.com/azakhary/humanoit",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "lmdk321321/AI-API-Gateway-Rankings": {
+      "full_name": "lmdk321321/AI-API-Gateway-Rankings",
+      "description": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API gateway comparison · best AI API gateways · AI API provider rankings · third-party AI API providers · LLM API provider comparison ",
+      "language": "HTML",
+      "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "vanwayplus/open_solved_jepa": {
+      "full_name": "vanwayplus/open_solved_jepa",
+      "description": "Open 'Solved JEPA'",
+      "language": "Python",
+      "url": "https://github.com/vanwayplus/open_solved_jepa",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "ds-kimi/keytremor": {
+      "full_name": "ds-kimi/keytremor",
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "language": "Python",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [
+        "accelerometer",
+        "apple-silicon",
+        "gyroscope",
+        "keystroke-inference",
+        "macbook",
+        "machine-learning",
+        "macos",
+        "privacy",
+        "pytorch",
+        "security-research",
+        "side-channel",
+        "swift"
+      ],
+      "category": "AI / ML",
+      "version": "v1.0.0"
+    },
+    "IdentityCop/car-negotiation-skill": {
+      "full_name": "IdentityCop/car-negotiation-skill",
+      "description": "",
+      "language": "Unknown",
+      "url": "https://github.com/IdentityCop/car-negotiation-skill",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.0.0"
+    },
+    "Intelfy-Co/virality-skills": {
+      "full_name": "Intelfy-Co/virality-skills",
+      "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+      "language": "Python",
+      "url": "https://github.com/Intelfy-Co/virality-skills",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "gemini",
+        "roblox",
+        "thumbnails"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "zheznanohana/nekodrop": {
+      "full_name": "zheznanohana/nekodrop",
+      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+      "language": "Rust",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [
+        "airdrop",
+        "awdl",
+        "cpp20",
+        "csharp",
+        "iwlwifi",
+        "wifi",
+        "windows"
+      ],
+      "category": "Other",
+      "version": "v3.2.0"
+    },
+    "nexu-io/opentv": {
+      "full_name": "nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "language": "TypeScript",
+      "url": "https://github.com/nexu-io/opentv",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dramabox",
+        "dsh",
+        "dsh-plugin",
+        "ffmpeg",
+        "higgsfield-alternative",
+        "libtv-alternative",
+        "local-first",
+        "mcp",
+        "minimax",
+        "motion-comic",
+        "reelshort",
+        "short-drama",
+        "video-generation"
+      ],
+      "category": "Agentic",
+      "version": "v0.1.2"
+    },
+    "made-in-common/sketch-svg-match": {
+      "full_name": "made-in-common/sketch-svg-match",
+      "description": "Freehand sketch and visual similarity matching engine for SVG icons",
+      "language": "TypeScript",
+      "url": "https://github.com/made-in-common/sketch-svg-match",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [
+        "freehand",
+        "icon-search",
+        "matching",
+        "search",
+        "sketch",
+        "svg"
+      ],
+      "category": "Other",
+      "version": "v0.1.1"
+    },
+    "current/matter": {
+      "full_name": "current/matter",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "url": "https://github.com/current/matter",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
     }
   }
 }

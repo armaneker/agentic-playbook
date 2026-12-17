@@ -56090,7 +56090,7 @@
     },
     "lymvista/DeskDive": {
       "full_name": "lymvista/DeskDive",
-      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
       "url": "https://github.com/lymvista/DeskDive",
       "first_seen": "2026-12-16",
@@ -56312,6 +56312,37 @@
       "first_seen": "2026-12-17",
       "has_summary": false,
       "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "SirilLM/siri-llm": {
+      "full_name": "SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "language": "JavaScript",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [],
+      "category": "AI / ML",
+      "version": null
+    },
+    "felixpy/tailfin": {
+      "full_name": "felixpy/tailfin",
+      "description": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
+      "language": "TypeScript",
+      "url": "https://github.com/felixpy/tailfin",
+      "first_seen": "2026-12-17",
+      "has_summary": false,
+      "topics": [
+        "aviation",
+        "flight-simulator",
+        "terrain",
+        "threejs",
+        "typescript",
+        "volumetric-clouds",
+        "web-audio",
+        "webgpu"
+      ],
       "category": "Other",
       "version": null
     }

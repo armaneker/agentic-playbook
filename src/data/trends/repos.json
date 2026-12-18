@@ -54798,7 +54798,7 @@
       "topics": [
         "android",
         "ios",
-        "virtual-machine"
+        "ios-on-android"
       ],
       "category": "Mobile",
       "version": "v0.1"
@@ -55996,6 +55996,7 @@
       "has_summary": false,
       "topics": [
         "0day",
+        "ai-penetration-testing",
         "ai-security",
         "appsec",
         "autonomous-agents",
@@ -56005,9 +56006,13 @@
         "llm-agents",
         "multi-agent",
         "offensive-security",
+        "pentesting",
         "rce",
+        "red-team",
         "reverse-engineering",
+        "security",
         "security-research",
+        "security-tools",
         "vulnerability-research",
         "zero-day"
       ],
@@ -56058,7 +56063,7 @@
     },
     "mirabase/mirabase": {
       "full_name": "mirabase/mirabase",
-      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
       "language": "TypeScript",
       "url": "https://github.com/mirabase/mirabase",
       "first_seen": "2026-12-16",
@@ -56074,11 +56079,11 @@
         "knowledge-base",
         "langchain",
         "llm",
-        "llm-memory",
         "long-term-memory",
         "mcp",
         "mcp-server",
         "model-context-protocol",
+        "multi-agent",
         "postgresql",
         "rag",
         "self-hosted",
@@ -56493,6 +56498,60 @@
       ],
       "category": "Agentic",
       "version": "readme-media-20261214"
+    },
+    "A7s-AI/a7s-builder": {
+      "full_name": "A7s-AI/a7s-builder",
+      "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+      "language": "TypeScript",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "first_seen": "2026-12-18",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "codex",
+        "mcp",
+        "saas-starter",
+        "tanstack-start",
+        "typescript",
+        "vibe-coding"
+      ],
+      "category": "Agentic",
+      "version": "v1.1.4"
+    },
+    "xuliang2024/lowb": {
+      "full_name": "xuliang2024/lowb",
+      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "language": "TypeScript",
+      "url": "https://github.com/xuliang2024/lowb",
+      "first_seen": "2026-12-18",
+      "has_summary": false,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-pricing",
+        "ai-subscription",
+        "api-relay",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "gemini",
+        "grok",
+        "llms-txt",
+        "openai",
+        "price-comparison",
+        "price-tracker",
+        "react",
+        "typescript",
+        "vite"
+      ],
+      "category": "Agentic",
+      "version": null
     }
   }
 }

@@ -56552,6 +56552,71 @@
       ],
       "category": "Agentic",
       "version": null
+    },
+    "jonathanmuller/NoModem": {
+      "full_name": "jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "first_seen": "2026-12-18",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "anthropics/rattle": {
+      "full_name": "anthropics/rattle",
+      "description": "",
+      "language": "Rust",
+      "url": "https://github.com/anthropics/rattle",
+      "first_seen": "2026-12-18",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "51bodila/101-percent-of-astra-6.3": {
+      "full_name": "51bodila/101-percent-of-astra-6.3",
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "language": "PowerShell",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "first_seen": "2026-12-18",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "kesnsandi/Uncensored-AI-Image-Video-Generator": {
+      "full_name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "language": "Unknown",
+      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "first_seen": "2026-12-18",
+      "has_summary": false,
+      "topics": [
+        "ai-animation-generator",
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free",
+        "anime-api",
+        "anime-downloader",
+        "animepahe",
+        "animepahe-anime",
+        "chatbot",
+        "chatbots",
+        "doujin",
+        "gogoanime",
+        "image-to-video-ai",
+        "nudity",
+        "rule34",
+        "uncensored-ai-chat",
+        "uncensored-ai-image-video-generator",
+        "unrestricted-ai"
+      ],
+      "category": "Other",
+      "version": null
     }
   }
 }

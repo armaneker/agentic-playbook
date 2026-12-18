@@ -54028,6 +54028,7 @@
       "first_seen": "2026-12-06",
       "has_summary": false,
       "topics": [
+        "ade",
         "agent-ide",
         "ai-agents",
         "automation",
@@ -54038,7 +54039,6 @@
         "grok-bot",
         "hermes-agent",
         "mobile-app",
-        "muse",
         "openclaw",
         "opencode",
         "orchestration",
@@ -56615,6 +56615,36 @@
         "uncensored-ai-image-video-generator",
         "unrestricted-ai"
       ],
+      "category": "Other",
+      "version": null
+    },
+    "stefaniaeth2/uncensored-ai-photo-video-generator": {
+      "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "language": "Unknown",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "first_seen": "2026-12-18",
+      "has_summary": false,
+      "topics": [
+        "adult-api",
+        "ai-image-generator-free",
+        "chatbot",
+        "chatbot-development",
+        "chatbots",
+        "nudity",
+        "uncensored-ai-image-video-generator"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "DeepCybo-PhysAI/360-JEPA": {
+      "full_name": "DeepCybo-PhysAI/360-JEPA",
+      "description": "360°-JEPA: Latent Prediction Is All You Need | Panoramic representation learning and 360RepBench",
+      "language": "Python",
+      "url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+      "first_seen": "2026-12-18",
+      "has_summary": false,
+      "topics": [],
       "category": "Other",
       "version": null
     }

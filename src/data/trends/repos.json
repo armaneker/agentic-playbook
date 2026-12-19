@@ -56470,7 +56470,7 @@
     "PopostAI/popost": {
       "full_name": "PopostAI/popost",
       "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
-      "language": "HTML",
+      "language": "TypeScript",
       "url": "https://github.com/PopostAI/popost",
       "first_seen": "2026-12-18",
       "has_summary": false,
@@ -56722,6 +56722,22 @@
       "has_summary": false,
       "topics": [
         "uncensored-ai-image-video-generator"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "heartchameleonneedle/Lossless-Scaling-2026": {
+      "full_name": "heartchameleonneedle/Lossless-Scaling-2026",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/heartchameleonneedle/Lossless-Scaling-2026",
+      "first_seen": "2026-12-19",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
       ],
       "category": "Other",
       "version": null

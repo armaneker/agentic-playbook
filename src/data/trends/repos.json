@@ -56741,6 +56741,50 @@
       ],
       "category": "Other",
       "version": null
+    },
+    "Bndrwe/bob": {
+      "full_name": "Bndrwe/bob",
+      "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+      "language": "Python",
+      "url": "https://github.com/Bndrwe/bob",
+      "first_seen": "2026-12-19",
+      "has_summary": false,
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "category": "Agentic",
+      "version": "v0.1.5"
+    },
+    "the-shop/mitnc": {
+      "full_name": "the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": "Unknown",
+      "url": "https://github.com/the-shop/mitnc",
+      "first_seen": "2026-12-19",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "emberian/swarmholler": {
+      "full_name": "emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "language": "Python",
+      "url": "https://github.com/emberian/swarmholler",
+      "first_seen": "2026-12-19",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
     }
   }
 }

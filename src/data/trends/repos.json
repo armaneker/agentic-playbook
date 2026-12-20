@@ -56744,7 +56744,7 @@
     },
     "Bndrwe/bob": {
       "full_name": "Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
       "language": "Python",
       "url": "https://github.com/Bndrwe/bob",
       "first_seen": "2026-12-19",
@@ -56902,6 +56902,44 @@
       "topics": [],
       "category": "Other",
       "version": "0.0.14"
+    },
+    "RitOnchain/opentick": {
+      "full_name": "RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "language": "HTML",
+      "url": "https://github.com/RitOnchain/opentick",
+      "first_seen": "2026-12-20",
+      "has_summary": false,
+      "topics": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "Sudhendra/pretrain-index": {
+      "full_name": "Sudhendra/pretrain-index",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "language": "TypeScript",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "first_seen": "2026-12-20",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "cloudflare-pages",
+        "foundation-models",
+        "knowledge-base",
+        "llm",
+        "machine-learning",
+        "mcp",
+        "mcp-server",
+        "multimodal",
+        "pretraining"
+      ],
+      "category": "Agentic",
+      "version": "v0.5.0"
     }
   }
 }

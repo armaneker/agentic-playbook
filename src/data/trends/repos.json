@@ -50980,6 +50980,7 @@
         "lgpd",
         "mcp",
         "mcp-server",
+        "model-context-protocol",
         "opt-out",
         "personal-data",
         "pipeda",
@@ -56744,7 +56745,7 @@
     },
     "Bndrwe/bob": {
       "full_name": "Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
       "language": "Python",
       "url": "https://github.com/Bndrwe/bob",
       "first_seen": "2026-12-19",
@@ -56972,6 +56973,40 @@
       ],
       "category": "Agentic",
       "version": "v0.1.213"
+    },
+    "ChipBeeRegister/Lossless-Scaling-2026": {
+      "full_name": "ChipBeeRegister/Lossless-Scaling-2026",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+      "first_seen": "2026-12-21",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "joshkim456/visi": {
+      "full_name": "joshkim456/visi",
+      "description": "A face for your agent. A React component with real-time expressions and gestures.",
+      "language": "TypeScript",
+      "url": "https://github.com/joshkim456/visi",
+      "first_seen": "2026-12-21",
+      "has_summary": false,
+      "topics": [
+        "animation",
+        "avatar",
+        "react",
+        "typescript",
+        "voice-agents",
+        "webgl"
+      ],
+      "category": "Web Framework",
+      "version": "v0.2.0"
     }
   }
 }

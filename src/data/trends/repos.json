@@ -56334,7 +56334,7 @@
     },
     "felixpy/tailfin": {
       "full_name": "felixpy/tailfin",
-      "description": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
+      "description": "An open-source flight simulator that runs locally in your browser using Three.js and WebGPU. Fly anywhere on Earth and share aerial photos.",
       "language": "TypeScript",
       "url": "https://github.com/felixpy/tailfin",
       "first_seen": "2026-12-17",
@@ -56350,7 +56350,7 @@
         "webgpu"
       ],
       "category": "Other",
-      "version": null
+      "version": "v0.1.0"
     },
     "naklecha/caramel-2": {
       "full_name": "naklecha/caramel-2",
@@ -56746,7 +56746,7 @@
     },
     "Bndrwe/bob": {
       "full_name": "Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+      "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
       "language": "Python",
       "url": "https://github.com/Bndrwe/bob",
       "first_seen": "2026-12-19",

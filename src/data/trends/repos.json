@@ -56404,18 +56404,34 @@
     },
     "yushu-ing/MacOverseas": {
       "full_name": "yushu-ing/MacOverseas",
-      "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "description": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
       "language": "Swift",
       "url": "https://github.com/yushu-ing/MacOverseas",
       "first_seen": "2026-12-18",
       "has_summary": false,
       "topics": [
+        "appkit",
+        "apple-intelligence",
+        "apple-maps",
+        "apple-news",
+        "apple-silicon",
         "cat-app",
+        "chatgpt",
+        "claude",
+        "deepseek",
+        "gemini",
+        "icloud-private-relay",
         "liquid-glass",
+        "llm",
+        "mac",
         "macos",
-        "swiftui"
+        "macos-app",
+        "qwen",
+        "siri",
+        "swift",
+        "unlock"
       ],
-      "category": "Other",
+      "category": "AI / ML",
       "version": "v1.2.0"
     },
     "TiElixir/blender-anything": {
@@ -57197,6 +57213,74 @@
       ],
       "category": "Other",
       "version": null
+    },
+    "soci-art/3uFPSync-iOS": {
+      "full_name": "soci-art/3uFPSync-iOS",
+      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
+      "language": "Swift",
+      "url": "https://github.com/soci-art/3uFPSync-iOS",
+      "first_seen": "2026-12-22",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.0.6"
+    },
+    "LEXUGE/robotic": {
+      "full_name": "LEXUGE/robotic",
+      "description": "Block known Anthropic source networks",
+      "language": "Unknown",
+      "url": "https://github.com/LEXUGE/robotic",
+      "first_seen": "2026-12-22",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "vibegameengine/mesh-2-hair": {
+      "full_name": "vibegameengine/mesh-2-hair",
+      "description": "Mesh to hair",
+      "language": "TypeScript",
+      "url": "https://github.com/vibegameengine/mesh-2-hair",
+      "first_seen": "2026-12-22",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "openwaka/openwaka": {
+      "full_name": "openwaka/openwaka",
+      "description": "Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.",
+      "language": "TypeScript",
+      "url": "https://github.com/openwaka/openwaka",
+      "first_seen": "2026-12-22",
+      "has_summary": false,
+      "topics": [
+        "ai-agent",
+        "ai-coworker",
+        "grok-bot",
+        "mcp",
+        "nextjs",
+        "self-hosted",
+        "slack-bot",
+        "telegram-bot",
+        "typescript",
+        "vercel",
+        "viktor",
+        "whatsapp-bot"
+      ],
+      "category": "Agentic",
+      "version": "v2026.12.22-2"
+    },
+    "n8n-io/werk": {
+      "full_name": "n8n-io/werk",
+      "description": "An open-source agent workspace with its own SoTA harness and autonomous bots",
+      "language": "TypeScript",
+      "url": "https://github.com/n8n-io/werk",
+      "first_seen": "2026-12-22",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.1.96"
     }
   }
 }

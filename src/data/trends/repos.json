@@ -54791,15 +54791,20 @@
     },
     "tiann/iDroid": {
       "full_name": "tiann/iDroid",
-      "description": "Open an app. You're in iOS.",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
       "language": "C++",
       "url": "https://github.com/tiann/iDroid",
       "first_seen": "2026-12-09",
       "has_summary": false,
       "topics": [
         "android",
+        "homeview",
         "ios",
-        "ios-on-android"
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
       ],
       "category": "Mobile",
       "version": "v0.1"
@@ -55712,7 +55717,7 @@
     },
     "LewisOrton/tailremote": {
       "full_name": "LewisOrton/tailremote",
-      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
       "language": "C",
       "url": "https://github.com/LewisOrton/tailremote",
       "first_seen": "2026-12-14",
@@ -56404,7 +56409,7 @@
     },
     "yushu-ing/MacOverseas": {
       "full_name": "yushu-ing/MacOverseas",
-      "description": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
+      "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
       "language": "Swift",
       "url": "https://github.com/yushu-ing/MacOverseas",
       "first_seen": "2026-12-18",
@@ -56423,9 +56428,9 @@
         "icloud-private-relay",
         "liquid-glass",
         "llm",
-        "mac",
         "macos",
         "macos-app",
+        "macos-utility",
         "qwen",
         "siri",
         "swift",
@@ -56762,7 +56767,7 @@
     },
     "Bndrwe/bob": {
       "full_name": "Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "description": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
       "language": "Python",
       "url": "https://github.com/Bndrwe/bob",
       "first_seen": "2026-12-19",
@@ -57216,7 +57221,7 @@
     },
     "soci-art/3uFPSync-iOS": {
       "full_name": "soci-art/3uFPSync-iOS",
-      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
+      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
       "language": "Swift",
       "url": "https://github.com/soci-art/3uFPSync-iOS",
       "first_seen": "2026-12-22",
@@ -57281,6 +57286,17 @@
       "topics": [],
       "category": "Other",
       "version": "v0.1.96"
+    },
+    "21ar/open-ui": {
+      "full_name": "21ar/open-ui",
+      "description": "",
+      "language": "Swift",
+      "url": "https://github.com/21ar/open-ui",
+      "first_seen": "2026-12-22",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
     }
   }
 }

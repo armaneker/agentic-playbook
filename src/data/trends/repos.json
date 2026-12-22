@@ -56767,7 +56767,7 @@
     },
     "Bndrwe/bob": {
       "full_name": "Bndrwe/bob",
-      "description": "3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "language": "Python",
       "url": "https://github.com/Bndrwe/bob",
       "first_seen": "2026-12-19",
@@ -57292,6 +57292,17 @@
       "description": "",
       "language": "Swift",
       "url": "https://github.com/21ar/open-ui",
+      "first_seen": "2026-12-22",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "whstudio123/ChipCell": {
+      "full_name": "whstudio123/ChipCell",
+      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "language": "C",
+      "url": "https://github.com/whstudio123/ChipCell",
       "first_seen": "2026-12-22",
       "has_summary": false,
       "topics": [],

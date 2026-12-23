@@ -56100,12 +56100,13 @@
     },
     "lymvista/DeskDive": {
       "full_name": "lymvista/DeskDive",
-      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
       "language": "Rust",
       "url": "https://github.com/lymvista/DeskDive",
       "first_seen": "2026-12-16",
       "has_summary": false,
       "topics": [
+        "claude-code",
         "codex",
         "computer-use",
         "computer-use-agent",
@@ -56123,6 +56124,7 @@
         "skydive",
         "skydive-alternative",
         "voice-control",
+        "wayland",
         "windows"
       ],
       "category": "Agentic",
@@ -56321,8 +56323,18 @@
       "url": "https://github.com/current/matter",
       "first_seen": "2026-12-17",
       "has_summary": false,
-      "topics": [],
-      "category": "Other",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "electron",
+        "macos",
+        "opencode",
+        "typescript"
+      ],
+      "category": "Agentic",
       "version": null
     },
     "SirilLM/siri-llm": {
@@ -57424,6 +57436,17 @@
       ],
       "category": "Agentic",
       "version": "cli-v0.3.1"
+    },
+    "MiG-NJU/MiniSkydive": {
+      "full_name": "MiG-NJU/MiniSkydive",
+      "description": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "language": "Python",
+      "url": "https://github.com/MiG-NJU/MiniSkydive",
+      "first_seen": "2026-12-23",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.0"
     }
   }
 }

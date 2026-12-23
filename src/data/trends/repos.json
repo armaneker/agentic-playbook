@@ -55424,7 +55424,6 @@
       "first_seen": "2026-12-12",
       "has_summary": false,
       "topics": [
-        "algebraic-effects",
         "blood",
         "cli",
         "compiler",
@@ -55792,7 +55791,7 @@
     },
     "zhenbai123/GPT-code-video-skills": {
       "full_name": "zhenbai123/GPT-code-video-skills",
-      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演",
       "language": "Python",
       "url": "https://github.com/zhenbai123/GPT-code-video-skills",
       "first_seen": "2026-12-15",
@@ -57371,6 +57370,60 @@
       ],
       "category": "Agentic",
       "version": "v1.0.14"
+    },
+    "Taichu-AI/ZDTaichu5.1-4B": {
+      "full_name": "Taichu-AI/ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "language": "Python",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "first_seen": "2026-12-23",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "PycKamil/skyfall": {
+      "full_name": "PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "language": "Swift",
+      "url": "https://github.com/PycKamil/skyfall",
+      "first_seen": "2026-12-23",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.7"
+    },
+    "agentrail-co/agentrail": {
+      "full_name": "agentrail-co/agentrail",
+      "description": "Open-source Agent Experience (AX) platform. See how AI agents discover, choose, and use your product and fix where they get stuck.",
+      "language": "TypeScript",
+      "url": "https://github.com/agentrail-co/agentrail",
+      "first_seen": "2026-12-23",
+      "has_summary": false,
+      "topics": [
+        "a2a",
+        "agent-analytics",
+        "agent-evals",
+        "agent-readiness",
+        "ai-agents",
+        "cli",
+        "developer-tools",
+        "docker-compose",
+        "github-action",
+        "llms-txt",
+        "mcp",
+        "model-context-protocol",
+        "observability",
+        "open-core",
+        "openapi",
+        "opentelemetry",
+        "self-hosted",
+        "typescript",
+        "webmcp",
+        "x402"
+      ],
+      "category": "Agentic",
+      "version": "cli-v0.3.1"
     }
   }
 }

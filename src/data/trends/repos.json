@@ -55418,8 +55418,8 @@
     },
     "anomalyco/blood": {
       "full_name": "anomalyco/blood",
-      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "language": "Unknown",
+      "description": "A stupidly fast language for building anything.",
+      "language": "C",
       "url": "https://github.com/anomalyco/blood",
       "first_seen": "2026-12-12",
       "has_summary": false,
@@ -55433,7 +55433,7 @@
         "systems-programming"
       ],
       "category": "DevTools",
-      "version": null
+      "version": "v0.0.19"
     },
     "51bodila/awesome-chatgpt-trading": {
       "full_name": "51bodila/awesome-chatgpt-trading",
@@ -56405,7 +56405,7 @@
       "has_summary": false,
       "topics": [],
       "category": "Other",
-      "version": null
+      "version": "v1.1"
     },
     "yushu-ing/MacOverseas": {
       "full_name": "yushu-ing/MacOverseas",
@@ -56844,7 +56844,7 @@
     "jd-opensource/AnyDive": {
       "full_name": "jd-opensource/AnyDive",
       "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-      "language": "Python",
+      "language": "JavaScript",
       "url": "https://github.com/jd-opensource/AnyDive",
       "first_seen": "2026-12-20",
       "has_summary": false,
@@ -57289,8 +57289,8 @@
     },
     "21ar/open-ui": {
       "full_name": "21ar/open-ui",
-      "description": "",
-      "language": "Swift",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "language": "Python",
       "url": "https://github.com/21ar/open-ui",
       "first_seen": "2026-12-22",
       "has_summary": false,
@@ -57308,6 +57308,69 @@
       "topics": [],
       "category": "Other",
       "version": null
+    },
+    "qybaihe/skyphone": {
+      "full_name": "qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "language": "Rust",
+      "url": "https://github.com/qybaihe/skyphone",
+      "first_seen": "2026-12-23",
+      "has_summary": false,
+      "topics": [
+        "adb",
+        "ai-agent",
+        "android",
+        "chatgpt",
+        "cli",
+        "computer-use",
+        "desktop-app",
+        "ios",
+        "mcp",
+        "rust",
+        "scrcpy",
+        "skydive",
+        "tauri",
+        "voice-control",
+        "webrtc"
+      ],
+      "category": "Agentic",
+      "version": "v0.3.0"
+    },
+    "openai/jillclimb": {
+      "full_name": "openai/jillclimb",
+      "description": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
+      "language": "Rust",
+      "url": "https://github.com/openai/jillclimb",
+      "first_seen": "2026-12-23",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "Audrey-cn/agent-dispatch": {
+      "full_name": "Audrey-cn/agent-dispatch",
+      "description": "Mirage 桌面端与 Agent Dispatch CLI。本地多模型网关，支持 OpenAI、Anthropic 和 Gemini 协议。按任务调度模型和本机工具，核对交付结果，断线后可继续。",
+      "language": "TypeScript",
+      "url": "https://github.com/Audrey-cn/agent-dispatch",
+      "first_seen": "2026-12-23",
+      "has_summary": false,
+      "topics": [
+        "agent-orchestration",
+        "ai-agent",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "electron",
+        "llm-gateway",
+        "local-first",
+        "mcp",
+        "multi-model",
+        "python",
+        "typescript"
+      ],
+      "category": "Agentic",
+      "version": "v1.0.14"
     }
   }
 }

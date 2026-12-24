@@ -57360,7 +57360,7 @@
     },
     "Audrey-cn/agent-dispatch": {
       "full_name": "Audrey-cn/agent-dispatch",
-      "description": "Mirage 桌面端与 Agent Dispatch CLI。本地多模型网关，支持 OpenAI、Anthropic 和 Gemini 协议。按任务调度模型和本机工具，核对交付结果，断线后可继续。",
+      "description": "Dispatch — Local AI model gateway & protocol compatibility layer (OpenAI, Anthropic, Gemini). Route coding agents, repair broken tool calls & SSE streams, and inspect every request locally.",
       "language": "TypeScript",
       "url": "https://github.com/Audrey-cn/agent-dispatch",
       "first_seen": "2026-12-23",
@@ -57447,6 +57447,268 @@
       "topics": [],
       "category": "Other",
       "version": "v0.2.0"
+    },
+    "shellus/phonelink": {
+      "full_name": "shellus/phonelink",
+      "description": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.",
+      "language": "Java",
+      "url": "https://github.com/shellus/phonelink",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "android",
+        "esim",
+        "pwa",
+        "self-hosted",
+        "sms",
+        "webrtc"
+      ],
+      "category": "Mobile",
+      "version": "v1.0.0"
+    },
+    "southforemancrack/Lossless-Scaling-Desktop": {
+      "full_name": "southforemancrack/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "JoasASantos/artex-arsenal-kit": {
+      "full_name": "JoasASantos/artex-arsenal-kit",
+      "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+      "language": "Python",
+      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "ai-redteam",
+        "artex",
+        "bugbounty",
+        "mcp",
+        "offensive-security",
+        "pentest",
+        "red-team",
+        "reverse-engineering",
+        "security-tools"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1": {
+      "full_name": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+      "description": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
+      "language": "Unknown",
+      "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "archive",
+        "archived",
+        "archlinux",
+        "rar",
+        "win-rar",
+        "win-rar-free",
+        "win-service",
+        "winrar",
+        "winrar-64",
+        "winrar-720",
+        "winrar-archive-management-tools",
+        "winrar-compression-methods",
+        "winrar-file-integrity-check",
+        "winrar-pc",
+        "zip",
+        "zip-code",
+        "zipcode",
+        "zipfile"
+      ],
+      "category": "Other",
+      "version": "v2.0.1"
+    },
+    "izulin/thinmatmul": {
+      "full_name": "izulin/thinmatmul",
+      "description": "Thin Matrix Multiplication in O(N²) Time — Przemysław Uznański (Pathway). Paper and Lean formalization.",
+      "language": "Lean",
+      "url": "https://github.com/izulin/thinmatmul",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "cicinauramaya/NemesIIS-Mitigation": {
+      "full_name": "cicinauramaya/NemesIIS-Mitigation",
+      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+      "language": "Unknown",
+      "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "aspnet",
+        "cve-2026-105519",
+        "cve-2026-142748",
+        "iis",
+        "mitigation",
+        "nemesiis",
+        "powershell",
+        "security-hardening",
+        "vulnerability-remediation",
+        "windows-server"
+      ],
+      "category": "Other",
+      "version": "v1.2.1"
+    },
+    "Sujalx77/Rustyrar": {
+      "full_name": "Sujalx77/Rustyrar",
+      "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+      "language": "Rust",
+      "url": "https://github.com/Sujalx77/Rustyrar",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "7zip",
+        "desktop-app",
+        "desktop-tools",
+        "gpui",
+        "rar-files",
+        "rust",
+        "windows"
+      ],
+      "category": "Other",
+      "version": "v0.3.7"
+    },
+    "houlong-xiong/Harmonic-Reasoning": {
+      "full_name": "houlong-xiong/Harmonic-Reasoning",
+      "description": "Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.",
+      "language": "Python",
+      "url": "https://github.com/houlong-xiong/Harmonic-Reasoning",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "thom-heinrich/piratecontextprotocol": {
+      "full_name": "thom-heinrich/piratecontextprotocol",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+      "language": "Python",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "pcp",
+        "pirate-context-protocol",
+        "python",
+        "self-hosted"
+      ],
+      "category": "Agentic",
+      "version": "v0.5.8"
+    },
+    "KrisWuli006/k-graph-saas": {
+      "full_name": "KrisWuli006/k-graph-saas",
+      "description": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
+      "language": "Python",
+      "url": "https://github.com/KrisWuli006/k-graph-saas",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "Souravdey777/notchling": {
+      "full_name": "Souravdey777/notchling",
+      "description": "Bob ⚫️ the Notchling: an open-source alternative to OpenAI's Skydive that lives in your Mac's notch. Watches your Claude Code sessions, uses your Mac, and types what you say.",
+      "language": "TypeScript",
+      "url": "https://github.com/Souravdey777/notchling",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "computer-use",
+        "electron",
+        "macos",
+        "notch",
+        "open-source"
+      ],
+      "category": "Agentic",
+      "version": "v0.0.5"
+    },
+    "vharness/veriDSH": {
+      "full_name": "vharness/veriDSH",
+      "description": "Formally Verified DeepSeek Harness",
+      "language": "TypeScript",
+      "url": "https://github.com/vharness/veriDSH",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "agent",
+        "agent-harness",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "formal-verification"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "wy51ai/weduboard": {
+      "full_name": "wy51ai/weduboard",
+      "description": "",
+      "language": "TypeScript",
+      "url": "https://github.com/wy51ai/weduboard",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.2.9"
+    },
+    "Correr-Zhou/code2image-master": {
+      "full_name": "Correr-Zhou/code2image-master",
+      "description": "A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality, editable artwork.",
+      "language": "TypeScript",
+      "url": "https://github.com/Correr-Zhou/code2image-master",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "blender",
+        "canvas",
+        "claude-code",
+        "claude-code-skills",
+        "claude-plugin",
+        "code-agent",
+        "codex",
+        "creative-code",
+        "creative-coding",
+        "creative-tools",
+        "generative-art",
+        "illustration",
+        "image-generation",
+        "plugin",
+        "procedural-generation",
+        "skills",
+        "threejs",
+        "visual-coding"
+      ],
+      "category": "Other",
+      "version": null
     }
   }
 }

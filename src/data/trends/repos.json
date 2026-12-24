@@ -56807,7 +56807,7 @@
       "has_summary": false,
       "topics": [],
       "category": "Other",
-      "version": null
+      "version": "v1.1"
     },
     "emberian/swarmholler": {
       "full_name": "emberian/swarmholler",
@@ -57809,7 +57809,7 @@
     },
     "taehnkim/webxtract": {
       "full_name": "taehnkim/webxtract",
-      "description": "",
+      "description": "99KB ML model for extracting fields from HTML",
       "language": "JavaScript",
       "url": "https://github.com/taehnkim/webxtract",
       "first_seen": "2026-12-24",
@@ -57855,6 +57855,55 @@
         "muse",
         "text-to-speech",
         "voice-chat"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "adaptyteam/paywall-expert": {
+      "full_name": "adaptyteam/paywall-expert",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "language": "Python",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "claude-code",
+        "claude-skills",
+        "paywall",
+        "pricing",
+        "subscriptions"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "xingrui7878-crypto/LokoSpace-AI-Desktop": {
+      "full_name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "description": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。",
+      "language": "TypeScript",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "first_seen": "2026-12-24",
+      "has_summary": false,
+      "topics": [
+        "agent-framework",
+        "agent-harness",
+        "agent-orchestration",
+        "agent-skills",
+        "ai-agents",
+        "ai-desktop",
+        "ai-plugins",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "fde",
+        "forward-deployed-engineering",
+        "group-chat",
+        "mcp",
+        "multi-agent",
+        "multi-agent-systems",
+        "orca",
+        "plugin-framework",
+        "plugin-sdk",
+        "workflow-automation"
       ],
       "category": "Agentic",
       "version": null

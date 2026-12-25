@@ -57920,7 +57920,7 @@
     },
     "BreadJS/elnino": {
       "full_name": "BreadJS/elnino",
-      "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
+      "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
       "language": "JavaScript",
       "url": "https://github.com/BreadJS/elnino",
       "first_seen": "2026-12-25",
@@ -58013,6 +58013,56 @@
       ],
       "category": "Web Framework",
       "version": "v1.4.0"
+    },
+    "imetn/homelab-os": {
+      "full_name": "imetn/homelab-os",
+      "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "language": "Go",
+      "url": "https://github.com/imetn/homelab-os",
+      "first_seen": "2026-12-25",
+      "has_summary": false,
+      "topics": [
+        "homelab",
+        "mihomo",
+        "openwrt",
+        "router",
+        "self-hosted"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "ConnorAILaurent/PawMuse": {
+      "full_name": "ConnorAILaurent/PawMuse",
+      "description": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "language": "Unknown",
+      "url": "https://github.com/ConnorAILaurent/PawMuse",
+      "first_seen": "2026-12-25",
+      "has_summary": false,
+      "topics": [
+        "3d-pet",
+        "ai-agent",
+        "ai-desktop-pet",
+        "desktop-companion",
+        "indie-app",
+        "macos",
+        "productivity",
+        "tauri",
+        "threejs",
+        "windows"
+      ],
+      "category": "Agentic",
+      "version": "v2.1.7"
+    },
+    "googlecreativelab/agent-skills": {
+      "full_name": "googlecreativelab/agent-skills",
+      "description": "A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab.",
+      "language": "TypeScript",
+      "url": "https://github.com/googlecreativelab/agent-skills",
+      "first_seen": "2026-12-25",
+      "has_summary": false,
+      "topics": [],
+      "category": "Agentic",
+      "version": null
     }
   }
 }

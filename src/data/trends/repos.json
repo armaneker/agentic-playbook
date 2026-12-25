@@ -56099,7 +56099,7 @@
     },
     "lymvista/DeskDive": {
       "full_name": "lymvista/DeskDive",
-      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+      "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
       "language": "Rust",
       "url": "https://github.com/lymvista/DeskDive",
       "first_seen": "2026-12-16",
@@ -58062,6 +58062,71 @@
       "has_summary": false,
       "topics": [],
       "category": "Agentic",
+      "version": null
+    },
+    "fursonek/smooth": {
+      "full_name": "fursonek/smooth",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "language": "Rust",
+      "url": "https://github.com/fursonek/smooth",
+      "first_seen": "2026-12-25",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.4.1"
+    },
+    "Symbolia-Assurance/hybrid-cls-v2": {
+      "full_name": "Symbolia-Assurance/hybrid-cls-v2",
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "language": "Python",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+      "first_seen": "2026-12-25",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.5.0"
+    },
+    "codeWithNitish01/OpenUltron": {
+      "full_name": "codeWithNitish01/OpenUltron",
+      "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+      "language": "Python",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "first_seen": "2026-12-25",
+      "has_summary": false,
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "computer-use",
+        "jarvis",
+        "llm",
+        "local-first",
+        "nemotron",
+        "ollama",
+        "openjarvis",
+        "openrouter",
+        "privacy",
+        "python",
+        "react",
+        "speech-recognition",
+        "ultron",
+        "voice-assistant",
+        "wake-word",
+        "whisper",
+        "windows"
+      ],
+      "category": "Agentic",
+      "version": "ultron-v1.1.0"
+    },
+    "ComposioHQ/botstack": {
+      "full_name": "ComposioHQ/botstack",
+      "description": "Deploy your own always-on AI bots to Vercel with one command.",
+      "language": "TypeScript",
+      "url": "https://github.com/ComposioHQ/botstack",
+      "first_seen": "2026-12-25",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
       "version": null
     }
   }

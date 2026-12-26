@@ -58184,7 +58184,7 @@
     "anomalyco/bloodshot": {
       "full_name": "anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
-      "language": "Objective-C",
+      "language": "C",
       "url": "https://github.com/anomalyco/bloodshot",
       "first_seen": "2026-12-26",
       "has_summary": false,
@@ -58221,6 +58221,41 @@
       ],
       "category": "Mobile",
       "version": "v0.2.1"
+    },
+    "context-dot-dev/blood-browser": {
+      "full_name": "context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "language": "JavaScript",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "first_seen": "2026-12-26",
+      "has_summary": false,
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "category": "Agentic",
+      "version": "v0.1.1"
+    },
+    "arezoumarita2-spec/ai-image-video-generators-no-filter": {
+      "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "language": "Unknown",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "first_seen": "2026-12-26",
+      "has_summary": false,
+      "topics": [
+        "uncensored-ai-image-video-generator"
+      ],
+      "category": "Other",
+      "version": null
     }
   }
 }

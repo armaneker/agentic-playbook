@@ -56777,7 +56777,7 @@
     },
     "Bndrwe/bob": {
       "full_name": "Bndrwe/bob",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
       "language": "Python",
       "url": "https://github.com/Bndrwe/bob",
       "first_seen": "2026-12-19",
@@ -58128,6 +58128,99 @@
       "topics": [],
       "category": "Other",
       "version": null
+    },
+    "pingdotgg/t3os": {
+      "full_name": "pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "language": "Python",
+      "url": "https://github.com/pingdotgg/t3os",
+      "first_seen": "2026-12-26",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "homelab",
+        "mini-pc",
+        "self-hosted",
+        "t3-code",
+        "ubuntu"
+      ],
+      "category": "Agentic",
+      "version": "v0.0.5"
+    },
+    "cihataykas/talktofit-3d-exercises": {
+      "full_name": "cihataykas/talktofit-3d-exercises",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "language": "Python",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "first_seen": "2026-12-26",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v2.0.0"
+    },
+    "zeeekh35k/deepseek-pojia": {
+      "full_name": "zeeekh35k/deepseek-pojia",
+      "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "language": "Python",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "first_seen": "2026-12-26",
+      "has_summary": false,
+      "topics": [
+        "ai",
+        "deepseek",
+        "dsh",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt"
+      ],
+      "category": "AI / ML",
+      "version": "v4.2.0"
+    },
+    "anomalyco/bloodshot": {
+      "full_name": "anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "language": "Objective-C",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "first_seen": "2026-12-26",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v0.1.1"
+    },
+    "erkamyaman/blood-native": {
+      "full_name": "erkamyaman/blood-native",
+      "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+      "language": "TypeScript",
+      "url": "https://github.com/erkamyaman/blood-native",
+      "first_seen": "2026-12-26",
+      "has_summary": false,
+      "topics": [
+        "android",
+        "app-framework",
+        "blood",
+        "blood-lang",
+        "cli",
+        "cross-platform",
+        "elm-architecture",
+        "expo",
+        "fabric",
+        "ios",
+        "mobile",
+        "mobile-development",
+        "native",
+        "native-apps",
+        "programming-language",
+        "react-native",
+        "typescript",
+        "webassembly"
+      ],
+      "category": "Mobile",
+      "version": "v0.2.1"
     }
   }
 }

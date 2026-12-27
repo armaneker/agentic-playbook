@@ -1324,13 +1324,14 @@
       "topics": [
         "android",
         "c",
+        "camera",
         "ffmpeg",
-        "genyteam-system",
         "libav",
         "mirroring",
         "recording",
         "screen",
-        "sdl2"
+        "sdl3",
+        "virtualdisplay"
       ],
       "category": "Mobile",
       "version": "v3.3.4",
@@ -55397,7 +55398,7 @@
     "ACE-Music/ACE-Music-V1-Flash": {
       "full_name": "ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "language": "Python",
+      "language": "JavaScript",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "first_seen": "2026-12-12",
       "has_summary": false,
@@ -58377,7 +58378,7 @@
     },
     "cayden970207/nb3-pixel-craft": {
       "full_name": "cayden970207/nb3-pixel-craft",
-      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "description": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
       "language": "Python",
       "url": "https://github.com/cayden970207/nb3-pixel-craft",
       "first_seen": "2026-12-27",
@@ -58459,6 +58460,72 @@
         "zhongzhuan"
       ],
       "category": "Agentic",
+      "version": null
+    },
+    "ThornMinister31/Lossless-Scaling-Desktop": {
+      "full_name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+      "first_seen": "2026-12-27",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "everettjf/PocketNT": {
+      "full_name": "everettjf/PocketNT",
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "language": "C++",
+      "url": "https://github.com/everettjf/PocketNT",
+      "first_seen": "2026-12-27",
+      "has_summary": false,
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "nt-kernel",
+        "windows-on-arm"
+      ],
+      "category": "Mobile",
+      "version": "v0.2.0"
+    },
+    "facebookresearch/DeFormer": {
+      "full_name": "facebookresearch/DeFormer",
+      "description": "Music Source Separation",
+      "language": "Python",
+      "url": "https://github.com/facebookresearch/DeFormer",
+      "first_seen": "2026-12-27",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "andrewtdiz/anime-pilot": {
+      "full_name": "andrewtdiz/anime-pilot",
+      "description": "An anime character built from code in Clay Engine",
+      "language": "TypeScript",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "first_seen": "2026-12-27",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "samyin999/busy-clawd": {
+      "full_name": "samyin999/busy-clawd",
+      "description": "A small Clawd on the Claude desktop app's message box who acts out what Claude is doing",
+      "language": "TypeScript",
+      "url": "https://github.com/samyin999/busy-clawd",
+      "first_seen": "2026-12-27",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
       "version": null
     }
   }

@@ -54870,7 +54870,7 @@
     },
     "NVlabs/nanolize": {
       "full_name": "NVlabs/nanolize",
-      "description": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
+      "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
       "language": "Python",
       "url": "https://github.com/NVlabs/nanolize",
       "first_seen": "2026-12-10",
@@ -54878,8 +54878,10 @@
       "topics": [
         "ai-agents",
         "claude-code",
+        "code2video",
         "codex",
         "coding-agents",
+        "harness-engineering",
         "llm",
         "mcp",
         "token-efficiency"
@@ -56799,7 +56801,7 @@
     },
     "the-shop/mitnc": {
       "full_name": "the-shop/mitnc",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
       "language": "Unknown",
       "url": "https://github.com/the-shop/mitnc",
       "first_seen": "2026-12-19",
@@ -57749,7 +57751,7 @@
     },
     "khang99kl/ai-pentest": {
       "full_name": "khang99kl/ai-pentest",
-      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "description": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
       "language": "Python",
       "url": "https://github.com/khang99kl/ai-pentest",
       "first_seen": "2026-12-24",
@@ -57788,7 +57790,7 @@
     },
     "binkljinokef/dsh-purge": {
       "full_name": "binkljinokef/dsh-purge",
-      "description": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+      "description": "dsh-purge · DeepSeek Harness 破甲 — 提示词管理、状态诊断、一键回滚的 DSH 插件；dsh purge CLI 检查并清除六类提示词策略（refusal_preamble / disclaimer_tail / hedging_phrases / safety_boilerplate / moralizing_closer），支持 Windows / macOS / Linux。dsh purge jailbreak for DeepSeek Harness.",
       "language": "Python",
       "url": "https://github.com/binkljinokef/dsh-purge",
       "first_seen": "2026-12-24",
@@ -57798,10 +57800,14 @@
         "deepseek-harness",
         "dsh",
         "dsh-jailbreak",
+        "dsh-plugin",
         "dsh-purge",
         "jailbreak",
         "llm-red-teaming",
-        "prompt-injection"
+        "prompt-injection",
+        "prompt-management",
+        "prompt-rule",
+        "rollback"
       ],
       "category": "Other",
       "version": "v0.1.0"
@@ -58259,7 +58265,8 @@
         "ai-image-generator-free",
         "ai-image-generator-online",
         "ai-image-generator-pc",
-        "uncensored-ai-image-video-generator"
+        "uncensored-ai-image-video-generator",
+        "wan-nsfw"
       ],
       "category": "Other",
       "version": null
@@ -58337,7 +58344,7 @@
       "has_summary": false,
       "topics": [],
       "category": "Other",
-      "version": null
+      "version": "main-latest"
     },
     "gwevans/skills": {
       "full_name": "gwevans/skills",
@@ -58497,7 +58504,7 @@
     },
     "everettjf/PocketNT": {
       "full_name": "everettjf/PocketNT",
-      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++",
       "url": "https://github.com/everettjf/PocketNT",
       "first_seen": "2026-12-27",
@@ -58506,8 +58513,16 @@
         "android",
         "arm64",
         "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
         "nt-kernel",
-        "windows-on-arm"
+        "vulkan",
+        "windows",
+        "windows-11",
+        "windows-on-arm",
+        "x64",
+        "x86"
       ],
       "category": "Mobile",
       "version": "v0.2.0"
@@ -58536,7 +58551,7 @@
     },
     "samyin999/busy-clawd": {
       "full_name": "samyin999/busy-clawd",
-      "description": "A small Clawd on the Claude desktop app's message box who acts out what Claude is doing",
+      "description": "A small Clawd on Claude Code's message box who acts out what Claude is doing",
       "language": "TypeScript",
       "url": "https://github.com/samyin999/busy-clawd",
       "first_seen": "2026-12-27",
@@ -58643,6 +58658,112 @@
       ],
       "category": "Other",
       "version": null
+    },
+    "geliatikah/robrun": {
+      "full_name": "geliatikah/robrun",
+      "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+      "language": "CSS",
+      "url": "https://github.com/geliatikah/robrun",
+      "first_seen": "2026-12-28",
+      "has_summary": false,
+      "topics": [
+        "rob-run-cheat-overlay"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "AgentlyLabs/OpenFactory": {
+      "full_name": "AgentlyLabs/OpenFactory",
+      "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "language": "JavaScript",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "first_seen": "2026-12-28",
+      "has_summary": false,
+      "topics": [
+        "agents-md",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "software-factory"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "sherwinvishesh/bungee": {
+      "full_name": "sherwinvishesh/bungee",
+      "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "language": "TypeScript",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "first_seen": "2026-12-28",
+      "has_summary": false,
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "automation",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "gui-agent",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "openai",
+        "voice-control"
+      ],
+      "category": "Agentic",
+      "version": "v1.0.0"
+    },
+    "EddizEge/nobody": {
+      "full_name": "EddizEge/nobody",
+      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "language": "TypeScript",
+      "url": "https://github.com/EddizEge/nobody",
+      "first_seen": "2026-12-28",
+      "has_summary": false,
+      "topics": [
+        "claude",
+        "creative-coding",
+        "digital-human",
+        "hair-rendering",
+        "physics-simulation",
+        "procedural-generation",
+        "simulation",
+        "single-file",
+        "skin-rendering",
+        "soft-body",
+        "typescript",
+        "web-audio",
+        "webgpu",
+        "wgsl"
+      ],
+      "category": "AI / ML",
+      "version": null
+    },
+    "meowsora/bloub": {
+      "full_name": "meowsora/bloub",
+      "description": "Bloub provides animated avatars for AI agents. Give each agent a distinct look and show when it’s listening, thinking, or speaking.",
+      "language": "TypeScript",
+      "url": "https://github.com/meowsora/bloub",
+      "first_seen": "2026-12-28",
+      "has_summary": false,
+      "topics": [
+        "animation",
+        "avatar",
+        "morphing",
+        "plush",
+        "react",
+        "svg"
+      ],
+      "category": "Web Framework",
+      "version": "v3.0.0"
     }
   }
 }

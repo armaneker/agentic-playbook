@@ -58425,31 +58425,25 @@
     },
     "starixs/StarDive": {
       "full_name": "starixs/StarDive",
-      "description": "Open-source alternative to OpenAI Skydive for macOS & Windows. Native voice & screen AI agent with background AX, Agent Island,  stardive语音控电脑",
+      "description": "Open-source OpenAI Skydive & Freefall alternative for macOS & Windows.",
       "language": "Python",
       "url": "https://github.com/starixs/StarDive",
       "first_seen": "2026-12-27",
       "has_summary": false,
       "topics": [
-        "ai-agent",
-        "chinese",
         "computer-use",
         "desktop-agent",
         "doubao",
-        "doubao-seed",
-        "gui-agent",
-        "local-llm",
+        "freefall",
+        "freefall-alternative",
         "macos",
-        "macos-automation",
         "mcp",
+        "ollama",
         "openai-skydive",
         "qwen",
         "skydive",
         "skydive-alternative",
-        "stardive",
-        "voice-agent",
         "voice-assistant",
-        "voice-control",
         "windows"
       ],
       "category": "Agentic",
@@ -59028,6 +59022,33 @@
       ],
       "category": "Agentic",
       "version": "v0.1.0"
+    },
+    "constantterm/gln": {
+      "full_name": "constantterm/gln",
+      "description": "",
+      "language": "Lean",
+      "url": "https://github.com/constantterm/gln",
+      "first_seen": "2026-12-29",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "FogTsuchikage/Lossless-Scaling-Desktop": {
+      "full_name": "FogTsuchikage/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+      "first_seen": "2026-12-29",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "category": "Other",
+      "version": null
     }
   }
 }

@@ -58692,7 +58692,7 @@
         "software-factory"
       ],
       "category": "Agentic",
-      "version": null
+      "version": "v1.25.0"
     },
     "sherwinvishesh/bungee": {
       "full_name": "sherwinvishesh/bungee",
@@ -59047,6 +59047,48 @@
         "lossless-scaling-git-version",
         "lossless-scaling-patched"
       ],
+      "category": "Other",
+      "version": null
+    },
+    "Ping-2o/lara-f2": {
+      "full_name": "Ping-2o/lara-f2",
+      "description": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+      "language": "Objective-C",
+      "url": "https://github.com/Ping-2o/lara-f2",
+      "first_seen": "2026-12-30",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v2.0.4-terminus"
+    },
+    "Het-Bhavsar/loop0": {
+      "full_name": "Het-Bhavsar/loop0",
+      "description": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK.",
+      "language": "C",
+      "url": "https://github.com/Het-Bhavsar/loop0",
+      "first_seen": "2026-12-30",
+      "has_summary": false,
+      "topics": [
+        "easyeda",
+        "ecg",
+        "health-data",
+        "heart-rate-variability",
+        "open-source-hardware",
+        "ppg",
+        "wearable",
+        "zephyr"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "nfzerox/macOSOniPad": {
+      "full_name": "nfzerox/macOSOniPad",
+      "description": "For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.",
+      "language": "Python",
+      "url": "https://github.com/nfzerox/macOSOniPad",
+      "first_seen": "2026-12-30",
+      "has_summary": false,
+      "topics": [],
       "category": "Other",
       "version": null
     }

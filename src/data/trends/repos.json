@@ -58922,7 +58922,7 @@
     "zhinea/tinydroid": {
       "full_name": "zhinea/tinydroid",
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "language": "C",
+      "language": "Rust",
       "url": "https://github.com/zhinea/tinydroid",
       "first_seen": "2026-12-29",
       "has_summary": false,
@@ -59141,6 +59141,54 @@
       "first_seen": "2026-12-30",
       "has_summary": false,
       "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "DeadInternetStudios/wet-pixels": {
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "language": "Python",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "first_seen": "2026-12-30",
+      "has_summary": false,
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev",
+        "godot",
+        "godot4",
+        "normal-mapping",
+        "pillow",
+        "pixel-art",
+        "python",
+        "sprite-animation",
+        "sprite-sheet",
+        "sprites",
+        "weather-effects"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "Spynovastaple/Lossless-Scaling-Desktop": {
+      "full_name": "Spynovastaple/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
+      "first_seen": "2026-12-30",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
       "category": "Other",
       "version": null
     }

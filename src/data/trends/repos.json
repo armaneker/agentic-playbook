@@ -6439,7 +6439,7 @@
     },
     "clash-verge-rev/clash-verge-rev": {
       "full_name": "clash-verge-rev/clash-verge-rev",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
       "language": "Rust",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "first_seen": "2026-04-13",
@@ -59189,6 +59189,157 @@
         "lossless-scaling-git-version",
         "lossless-scaling-patched"
       ],
+      "category": "Other",
+      "version": null
+    },
+    "anomalyco/switchblade": {
+      "full_name": "anomalyco/switchblade",
+      "description": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "language": "C",
+      "url": "https://github.com/anomalyco/switchblade",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "clipboard-manager",
+        "desktop-search",
+        "launcher",
+        "linux",
+        "macos",
+        "webassembly"
+      ],
+      "category": "Language",
+      "version": "v0.1.23"
+    },
+    "colombo-77/Trapman": {
+      "full_name": "colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "language": "JavaScript",
+      "url": "https://github.com/colombo-77/Trapman",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ],
+      "category": "Agentic",
+      "version": "v1.0.3"
+    },
+    "AffPapa/Kaban": {
+      "full_name": "AffPapa/Kaban",
+      "description": "Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included.",
+      "language": "Swift",
+      "url": "https://github.com/AffPapa/Kaban",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "appkit",
+        "browser",
+        "browser-profiles",
+        "imap",
+        "macos",
+        "notes",
+        "productivity",
+        "spreadsheets",
+        "swift",
+        "swiftui",
+        "webkit"
+      ],
+      "category": "Mobile",
+      "version": "v1.2.0"
+    },
+    "Angelydapeely56/Mystify": {
+      "full_name": "Angelydapeely56/Mystify",
+      "description": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo.",
+      "language": "Rust",
+      "url": "https://github.com/Angelydapeely56/Mystify",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "lyrics",
+        "music-player",
+        "rust",
+        "spotify",
+        "themes",
+        "windows"
+      ],
+      "category": "Other",
+      "version": "v0.10.0"
+    },
+    "facebookresearch/stem-fission": {
+      "full_name": "facebookresearch/stem-fission",
+      "description": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+      "language": "Python",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "HHAKOBIAN/claudus": {
+      "full_name": "HHAKOBIAN/claudus",
+      "description": "A free, open-source code editor and GUI for Claude Code on Mac, Windows and Linux: see each step, check every change, run several agents at once",
+      "language": "TypeScript",
+      "url": "https://github.com/HHAKOBIAN/claudus",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "ai-coding",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-code-gui",
+        "code-editor",
+        "desktop-app",
+        "electron",
+        "gui",
+        "monaco-editor",
+        "subagents",
+        "typescript",
+        "vue"
+      ],
+      "category": "Agentic",
+      "version": "v0.1.19"
+    },
+    "madewithcue/cuedesign": {
+      "full_name": "madewithcue/cuedesign",
+      "description": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones  on cue",
+      "language": "TypeScript",
+      "url": "https://github.com/madewithcue/cuedesign",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "ai-prompts",
+        "animation",
+        "component-library",
+        "copy-paste",
+        "free",
+        "nextjs",
+        "react",
+        "threejs",
+        "typescript",
+        "ui-components"
+      ],
+      "category": "Web Framework",
+      "version": null
+    },
+    "andrewtdiz/anime-meadow": {
+      "full_name": "andrewtdiz/anime-meadow",
+      "description": "An anime-style landscape built entirely from code in Clay Engine: grass, trees, rocks, sky, light and sound",
+      "language": "TypeScript",
+      "url": "https://github.com/andrewtdiz/anime-meadow",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [],
       "category": "Other",
       "version": null
     }

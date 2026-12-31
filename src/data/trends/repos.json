@@ -53162,7 +53162,7 @@
     },
     "mxhm11cr/WSM": {
       "full_name": "mxhm11cr/WSM",
-      "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "description": "Run Mac apps across Windows monitors or use Mac mode. Choose shared folders, clipboard and keyboard behavior. Generally stable with macOS Tahoe; macOS 27 is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
       "url": "https://github.com/mxhm11cr/WSM",
       "first_seen": "2026-12-03",
@@ -57774,7 +57774,7 @@
     "binkljinokef/hyperframes": {
       "full_name": "binkljinokef/hyperframes",
       "description": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
-      "language": "Python",
+      "language": "TypeScript",
       "url": "https://github.com/binkljinokef/hyperframes",
       "first_seen": "2026-12-24",
       "has_summary": false,
@@ -59234,19 +59234,22 @@
     },
     "AffPapa/Kaban": {
       "full_name": "AffPapa/Kaban",
-      "description": "Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included.",
+      "description": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
       "language": "Swift",
       "url": "https://github.com/AffPapa/Kaban",
       "first_seen": "2026-12-31",
       "has_summary": false,
       "topics": [
         "appkit",
+        "apple-silicon",
         "browser",
         "browser-profiles",
         "imap",
         "macos",
         "notes",
+        "privacy",
         "productivity",
+        "proxy",
         "spreadsheets",
         "swift",
         "swiftui",
@@ -59342,6 +59345,102 @@
       "topics": [],
       "category": "Other",
       "version": null
+    },
+    "stlin256/paper-broadside": {
+      "full_name": "stlin256/paper-broadside",
+      "description": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
+      "language": "JavaScript",
+      "url": "https://github.com/stlin256/paper-broadside",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "xraymemory/shrooms.md": {
+      "full_name": "xraymemory/shrooms.md",
+      "description": "LOG IN, TURN ON, FREAK OUT",
+      "language": "Unknown",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "prompts",
+        "soul-md"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "mino-minomushi/NatuPy": {
+      "full_name": "mino-minomushi/NatuPy",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "language": "Python",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "khang99kl/orca": {
+      "full_name": "khang99kl/orca",
+      "description": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+      "language": "TypeScript",
+      "url": "https://github.com/khang99kl/orca",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot-fleet",
+        "claude-code",
+        "codex",
+        "grok",
+        "orca"
+      ],
+      "category": "Agentic",
+      "version": "v3.2.0"
+    },
+    "bharinosha/t3code": {
+      "full_name": "bharinosha/t3code",
+      "description": "t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds.",
+      "language": "TypeScript",
+      "url": "https://github.com/bharinosha/t3code",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "mobile",
+        "remote-control",
+        "t3code",
+        "terminal",
+        "typescript"
+      ],
+      "category": "Agentic",
+      "version": "v3.2.0"
+    },
+    "zeeekh35k/firecrawl": {
+      "full_name": "zeeekh35k/firecrawl",
+      "description": "firecrawl — adapted from a trending project",
+      "language": "TypeScript",
+      "url": "https://github.com/zeeekh35k/firecrawl",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "ai",
+        "cli",
+        "firecrawl",
+        "open-source",
+        "python"
+      ],
+      "category": "AI / ML",
+      "version": "v1.0.0"
     }
   }
 }

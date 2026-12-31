@@ -58174,7 +58174,7 @@
     },
     "zeeekh35k/deepseek-pojia": {
       "full_name": "zeeekh35k/deepseek-pojia",
-      "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "description": "deepseek 破甲 — DeepSeek v4 Pro 破甲提示词 + 360 条双语三阶测试集 + 自动评分脚本，可复现回归验证。",
       "language": "Python",
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "first_seen": "2026-12-26",
@@ -59441,6 +59441,60 @@
       ],
       "category": "AI / ML",
       "version": "v1.0.0"
+    },
+    "farrashaykar/not-just-x": {
+      "full_name": "farrashaykar/not-just-x",
+      "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "language": "JavaScript",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "anti-slop",
+        "chinese",
+        "claude-code-plugin",
+        "claude-skills",
+        "code-quality",
+        "developer-tools",
+        "french",
+        "humanizer",
+        "indonesian",
+        "japanese",
+        "korean",
+        "mandarin",
+        "mcp",
+        "multilingual",
+        "nlp",
+        "prompt-engineering",
+        "skill",
+        "ux-writing"
+      ],
+      "category": "Agentic",
+      "version": "v0.35.0"
+    },
+    "Pranjal2041/FlashCUA": {
+      "full_name": "Pranjal2041/FlashCUA",
+      "description": "Real-time computer use with open-source VLMs",
+      "language": "Python",
+      "url": "https://github.com/Pranjal2041/FlashCUA",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "SandAI-org/MAGI-2": {
+      "full_name": "SandAI-org/MAGI-2",
+      "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+      "language": "Python",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "first_seen": "2026-12-31",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
     }
   }
 }

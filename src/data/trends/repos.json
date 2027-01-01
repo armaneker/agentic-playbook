@@ -59575,6 +59575,60 @@
       "topics": [],
       "category": "Other",
       "version": null
+    },
+    "yasirnoori/unslop-dashboard": {
+      "full_name": "yasirnoori/unslop-dashboard",
+      "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "language": "CSS",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "first_seen": "2027-01-01",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "iagoesteevezz/toysRust": {
+      "full_name": "iagoesteevezz/toysRust",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "language": "Rust",
+      "url": "https://github.com/iagoesteevezz/toysRust",
+      "first_seen": "2027-01-01",
+      "has_summary": false,
+      "topics": [
+        "color-picker",
+        "command-palette",
+        "fancyzones",
+        "keyboard-remapping",
+        "launcher",
+        "lightweight",
+        "microsoft",
+        "ocr",
+        "open-source",
+        "powertoys",
+        "powertoys-alternative",
+        "productivity",
+        "rust",
+        "rust-lang",
+        "screen-ruler",
+        "utilities",
+        "win32",
+        "window-manager",
+        "windows",
+        "windows-11"
+      ],
+      "category": "Other",
+      "version": "v0.8.1"
+    },
+    "Accio-org/SkyCUA": {
+      "full_name": "Accio-org/SkyCUA",
+      "description": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "language": "Python",
+      "url": "https://github.com/Accio-org/SkyCUA",
+      "first_seen": "2027-01-01",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
     }
   }
 }

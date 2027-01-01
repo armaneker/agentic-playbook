@@ -352,7 +352,7 @@
     },
     "Snailclimb/JavaGuide": {
       "full_name": "Snailclimb/JavaGuide",
-      "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
+      "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 Agent 面试。",
       "language": "JavaScript",
       "url": "https://github.com/Snailclimb/JavaGuide",
       "first_seen": "2026-03-22",
@@ -59493,6 +59493,54 @@
       "first_seen": "2026-12-31",
       "has_summary": false,
       "topics": [],
+      "category": "Other",
+      "version": null
+    },
+    "anomalyco/bleed": {
+      "full_name": "anomalyco/bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "language": "Unknown",
+      "url": "https://github.com/anomalyco/bleed",
+      "first_seen": "2027-01-01",
+      "has_summary": false,
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "category": "Agentic",
+      "version": null
+    },
+    "34306/jinsb": {
+      "full_name": "34306/jinsb",
+      "description": "a random injection tool for sb and apps",
+      "language": "Assembly",
+      "url": "https://github.com/34306/jinsb",
+      "first_seen": "2027-01-01",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "2.3.2"
+    },
+    "destacalestari56/wan-motion-review": {
+      "full_name": "destacalestari56/wan-motion-review",
+      "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "language": "Unknown",
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "first_seen": "2027-01-01",
+      "has_summary": false,
+      "topics": [
+        "image-to-video",
+        "text-to-video-generation",
+        "video-generation",
+        "wan-nsfw",
+        "wan2-2"
+      ],
       "category": "Other",
       "version": null
     }

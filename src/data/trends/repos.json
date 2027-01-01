@@ -56101,7 +56101,7 @@
     },
     "lymvista/DeskDive": {
       "full_name": "lymvista/DeskDive",
-      "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+      "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
       "language": "Rust",
       "url": "https://github.com/lymvista/DeskDive",
       "first_seen": "2026-12-16",
@@ -58981,7 +58981,7 @@
     },
     "AliSharjeell/BUADive": {
       "full_name": "AliSharjeell/BUADive",
-      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "description": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "language": "Rust",
       "url": "https://github.com/AliSharjeell/BUADive",
       "first_seen": "2026-12-29",
@@ -59541,6 +59541,38 @@
         "wan-nsfw",
         "wan2-2"
       ],
+      "category": "Other",
+      "version": null
+    },
+    "Dafenxz0/blooddesk": {
+      "full_name": "Dafenxz0/blooddesk",
+      "description": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.",
+      "language": "C",
+      "url": "https://github.com/Dafenxz0/blooddesk",
+      "first_seen": "2027-01-01",
+      "has_summary": false,
+      "topics": [
+        "anydesk",
+        "blood-lang",
+        "formal-verification",
+        "remote-desktop",
+        "rustdesk",
+        "systems-programming",
+        "websocket",
+        "zero-install",
+        "zstd"
+      ],
+      "category": "Other",
+      "version": "v3.5.0"
+    },
+    "Zefan-Cai/LastKV": {
+      "full_name": "Zefan-Cai/LastKV",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/Zefan-Cai/LastKV",
+      "first_seen": "2027-01-01",
+      "has_summary": false,
+      "topics": [],
       "category": "Other",
       "version": null
     }

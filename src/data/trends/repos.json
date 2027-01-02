@@ -59629,6 +59629,138 @@
       "topics": [],
       "category": "Other",
       "version": null
+    },
+    "Momentumicompact/Lossless-Scaling-Desktop": {
+      "full_name": "Momentumicompact/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+      "first_seen": "2027-01-02",
+      "has_summary": false,
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "achimala/superdream": {
+      "full_name": "achimala/superdream",
+      "description": "An iOS emulator that gives classic games modern graphics.",
+      "language": "Swift",
+      "url": "https://github.com/achimala/superdream",
+      "first_seen": "2027-01-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "graphics"
+    },
+    "thumanggors/cancut": {
+      "full_name": "thumanggors/cancut",
+      "description": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust",
+      "language": "Rust",
+      "url": "https://github.com/thumanggors/cancut",
+      "first_seen": "2027-01-02",
+      "has_summary": false,
+      "topics": [
+        "android",
+        "bahasa-indonesia",
+        "egui",
+        "ffmpeg",
+        "indonesia",
+        "open-source",
+        "rust",
+        "subtitles",
+        "video-editor",
+        "wgpu",
+        "whisper",
+        "windows"
+      ],
+      "category": "Mobile",
+      "version": "v0.5.4"
+    },
+    "indahcajames65/wan-video-cost-comparison": {
+      "full_name": "indahcajames65/wan-video-cost-comparison",
+      "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "language": "HTML",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "first_seen": "2027-01-02",
+      "has_summary": false,
+      "topics": [
+        "ai-futanari-generator",
+        "image-to-video",
+        "text-to-video-generation",
+        "video-generation",
+        "wan-nsfw",
+        "wan2-2"
+      ],
+      "category": "Other",
+      "version": null
+    },
+    "Keven-Crick/esp32-space-observatory": {
+      "full_name": "Keven-Crick/esp32-space-observatory",
+      "description": "Hear satellites with a $6 ESP32-C6 and a sticker antenna on a window. Receive-only firmware built on ESP-SDR, decoders for Starlink Direct to Cell, LTE and 5G NR, a live 3D sky page, and opt-in public sharing on ListenToSpace.com.",
+      "language": "Python",
+      "url": "https://github.com/Keven-Crick/esp32-space-observatory",
+      "first_seen": "2027-01-02",
+      "has_summary": false,
+      "topics": [
+        "5g-nr",
+        "citizen-science",
+        "direct-to-cell",
+        "esp-idf",
+        "esp32",
+        "esp32-c6",
+        "esp32-s3",
+        "lte",
+        "radio",
+        "rf",
+        "satellite",
+        "satellite-tracking",
+        "sdr",
+        "seeed-xiao",
+        "sgp4",
+        "signal-processing",
+        "software-defined-radio",
+        "starlink"
+      ],
+      "category": "Other",
+      "version": "v1.7.0"
+    },
+    "SZK01010101010101/tesla-rootssh": {
+      "full_name": "SZK01010101010101/tesla-rootssh",
+      "description": "特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道",
+      "language": "Python",
+      "url": "https://github.com/SZK01010101010101/tesla-rootssh",
+      "first_seen": "2027-01-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v1.1.14"
+    },
+    "neko-legends/neko-animator": {
+      "full_name": "neko-legends/neko-animator",
+      "description": "Animate any rigged 3D model: a timeline, IK for hands and feet, and pins that hold them in place.",
+      "language": "TypeScript",
+      "url": "https://github.com/neko-legends/neko-animator",
+      "first_seen": "2027-01-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": "v26.12.39"
+    },
+    "gabrielbuzziv/social-farm": {
+      "full_name": "gabrielbuzziv/social-farm",
+      "description": "Painel local para acompanhar personas de UGC e aquecer contas do TikTok e do Instagram, com o Codex operando um iPhone real.",
+      "language": "TypeScript",
+      "url": "https://github.com/gabrielbuzziv/social-farm",
+      "first_seen": "2027-01-02",
+      "has_summary": false,
+      "topics": [],
+      "category": "Other",
+      "version": null
     }
   }
 }
